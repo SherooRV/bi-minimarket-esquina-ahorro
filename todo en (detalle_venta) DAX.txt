@@ -1,0 +1,39 @@
+todo en (detalle_venta) DAX
+
+Costo Total = SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[costo_unitario])
+---------------------------------------------------------------------------------------------
+Estado Stock = 
+IF(
+    NOT ISBLANK([Stock Actual]),
+    IF([Stock Actual] <= MAX(productos[stock_minimo]), "Critico - Reponer", "Optimo")
+)
+
+---------------------------------------------------------------------------------------------
+Margen Bruto % = DIVIDE([Margen Bruto S/], [Ventas Totales], 0)
+
+---------------------------------------------------------------------------------------------
+Margen Bruto S/ = [Ventas Totales] - [Costo Total]
+---------------------------------------------------------------------------------------------
+Stock Actual = 
+VAR ProdActual = MAX(productos[id_producto])
+VAR UltimoID = 
+    CALCULATE(
+        MAX(movimientos_inventario[id_movimiento]),
+        FILTER(
+            ALL(movimientos_inventario),
+            movimientos_inventario[id_producto] = ProdActual
+        )
+    )
+RETURN
+CALCULATE(
+    SUM(movimientos_inventario[stock_actual]),
+    FILTER(
+        ALL(movimientos_inventario),
+        movimientos_inventario[id_producto] = ProdActual &&
+        movimientos_inventario[id_movimiento] = UltimoID
+    )
+)
+---------------------------------------------------------------------------------------------
+Ticket Promedio = DIVIDE([Ventas Totales], DISTINCTCOUNT(ventas[id_venta]), 0)
+---------------------------------------------------------------------------------------------
+Ventas Totales = SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[precio_unitario])
