@@ -1,22 +1,25 @@
 todo en (detalle_venta) DAX
+(Versión ampliada: incluye medidas originales + Inventario, Boletas/IGV y Despachos)
+Ver catálogo completo organizado en: dax/medidas_dax_completas.txt
 
 Costo Total = SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[costo_unitario])
 ---------------------------------------------------------------------------------------------
-Estado Stock = 
+Estado Stock =
+VAR Stock = [Stock Actual]
+VAR Minimo = MAX(productos[stock_minimo])
+RETURN
 IF(
-    NOT ISBLANK([Stock Actual]),
-    IF([Stock Actual] <= MAX(productos[stock_minimo]), "Critico - Reponer", "Optimo")
+    NOT ISBLANK(Stock),
+    IF(Stock <= Minimo, "Critico - Reponer", IF(Stock <= ROUNDUP(Minimo * 1.35, 0), "Alerta", "Optimo"))
 )
-
 ---------------------------------------------------------------------------------------------
 Margen Bruto % = DIVIDE([Margen Bruto S/], [Ventas Totales], 0)
-
 ---------------------------------------------------------------------------------------------
 Margen Bruto S/ = [Ventas Totales] - [Costo Total]
 ---------------------------------------------------------------------------------------------
-Stock Actual = 
+Stock Actual =
 VAR ProdActual = MAX(productos[id_producto])
-VAR UltimoID = 
+VAR UltimoID =
     CALCULATE(
         MAX(movimientos_inventario[id_movimiento]),
         FILTER(
@@ -37,3 +40,17 @@ CALCULATE(
 Ticket Promedio = DIVIDE([Ventas Totales], DISTINCTCOUNT(ventas[id_venta]), 0)
 ---------------------------------------------------------------------------------------------
 Ventas Totales = SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[precio_unitario])
+---------------------------------------------------------------------------------------------
+Productos en Stock Critico = COUNTROWS(FILTER(VALUES(productos[id_producto]), [Stock Actual] <= CALCULATE(MAX(productos[stock_minimo]))))
+---------------------------------------------------------------------------------------------
+Valorizacion Inventario S/ = SUMX(VALUES(productos[id_producto]), [Stock Actual] * CALCULATE(MAX(productos[costo_unitario])))
+---------------------------------------------------------------------------------------------
+IGV Recaudado S/ = CALCULATE(SUM(comprobantes[igv]), comprobantes[estado] = "EMITIDA")
+---------------------------------------------------------------------------------------------
+Comprobantes Emitidos = CALCULATE(COUNTROWS(comprobantes), comprobantes[estado] = "EMITIDA")
+---------------------------------------------------------------------------------------------
+Despachos Entregados = CALCULATE(COUNTROWS(despachos), despachos[estado] = "ENTREGADO")
+---------------------------------------------------------------------------------------------
+Tasa Cumplimiento Despacho % = DIVIDE([Despachos Entregados], CALCULATE(COUNTROWS(despachos), despachos[estado] <> "CANCELADO"), 0)
+---------------------------------------------------------------------------------------------
+Tiempo Promedio Entrega (min) = CALCULATE(AVERAGE(despachos[tiempo_entrega_min]), despachos[estado] = "ENTREGADO")

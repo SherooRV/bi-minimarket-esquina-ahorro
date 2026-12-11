@@ -1,0 +1,5 @@
+app/data/minimarket.db
+app/data/minimarket.db-*
+node_modules/
+.DS_Store
+Thumbs.db

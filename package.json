@@ -1,0 +1,14 @@
+{
+  "name": "bi-minimarket-esquina-ahorro",
+  "version": "2.0.0",
+  "description": "Sistema Integral de BI, Gestion de Inventario, Boletas/Facturas y Despachos - Minimarket La Esquina del Ahorro S.A.C.",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "seed": "python database/generar_datos_semilla.py",
+    "test": "node app/test_smoke.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

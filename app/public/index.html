@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Esquina del Ahorro S.A.C. — Sistema Integral BI, Inventario, Boletas y Despacho</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar no-print">
+      <div class="brand">
+        <div class="brand-logo">EA</div>
+        <div>
+          <div class="brand-title">La Esquina del Ahorro</div>
+          <div class="brand-sub">S.A.C. · Comas, Lima</div>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>Dashboard BI</span>
+        </button>
+        <button class="nav-item" data-view="pos">
+          <span class="nav-icon">🛒</span>
+          <span>Caja POS y Boletas</span>
+        </button>
+        <button class="nav-item" data-view="inventario">
+          <span class="nav-icon">📦</span>
+          <span>Gestión de Inventario</span>
+          <span class="badge badge-danger" id="navCriticos">0</span>
+        </button>
+        <button class="nav-item" data-view="comprobantes">
+          <span class="nav-icon">🧾</span>
+          <span>Boletas y Facturas</span>
+        </button>
+        <button class="nav-item" data-view="despachos">
+          <span class="nav-icon">🚚</span>
+          <span>Despachos y Entregas</span>
+          <span class="badge badge-warn" id="navDespachos">0</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="export-box">
+          <div class="export-title">Exportar a Power BI (CSV)</div>
+          <div class="export-links">
+            <a href="/api/export/ventas" download>Ventas</a>
+            <a href="/api/export/inventario" download>Inventario</a>
+            <a href="/api/export/comprobantes" download>Boletas</a>
+            <a href="/api/export/despachos" download>Despachos</a>
+          </div>
+        </div>
+        <div class="version-tag">v2.0 · BI + Operaciones + RLS</div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+      <header class="topbar no-print">
+        <div>
+          <h1 id="pageTitle">Dashboard BI Gerencial</h1>
+          <p id="pageSubtitle">Inteligencia de negocios conectada en tiempo real a ventas, inventario, boletas y despachos</p>
+        </div>
+        <div class="topbar-controls">
+          <div class="role-box">
+            <label for="rolSelect">Perfil RLS (RNF-03):</label>
+            <select id="rolSelect">
+              <option value="GERENCIA">Administrador General (Gerencia)</option>
+              <option value="CAJA">Cajero (Caja / Ventas)</option>
+              <option value="ALMACEN">Auxiliar de Almacén y Despacho</option>
+            </select>
+          </div>
+          <button class="btn btn-ghost" id="btnRefresh" title="Actualizar datos">↻ Actualizar</button>
+        </div>
+      </header>
+
+      <div id="toast" class="toast hidden no-print"></div>
+
+      <!-- ==================== VISTA 1: DASHBOARD BI ==================== -->
+      <section id="view-dashboard" class="view active">
+        <div class="filter-bar card no-print">
+          <div class="filter-group">
+            <label>Mes</label>
+            <select id="fMes"><option value="TODOS">Todos (2026)</option></select>
+          </div>
+          <div class="filter-group">
+            <label>Categoría</label>
+            <select id="fCategoria"><option value="TODAS">Todas</option></select>
+          </div>
+          <div class="filter-group">
+            <label>Turno</label>
+            <select id="fTurno">
+              <option value="TODOS">Todos</option>
+              <option value="Manana">Mañana</option>
+              <option value="Tarde/Noche">Tarde/Noche</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label>Método de pago</label>
+            <select id="fMetodo">
+              <option value="TODOS">Todos</option>
+              <option value="Yape">Yape</option>
+              <option value="Efectivo">Efectivo</option>
+              <option value="Plin">Plin</option>
+              <option value="Tarjeta">Tarjeta</option>
+            </select>
+          </div>
+          <button class="btn btn-secondary" id="btnLimpiarFiltros">Limpiar filtros</button>
+        </div>
+
+        <div class="rls-banner hidden" id="rlsBanner">
+          🔒 <strong>Control de acceso por rol activo (RNF-03):</strong> Los costos unitarios, márgenes de ganancia y valorización de inventario están ocultos para este perfil operativo.
+        </div>
+
+        <div class="kpi-grid" id="dashboardKpis"></div>
+
+        <div class="charts-grid">
+          <div class="card chart-card span-2">
+            <div class="card-header">
+              <h3>Evolución Mensual de Ventas y Margen Bruto (2026)</h3>
+              <span class="pill">Tiempo real</span>
+            </div>
+            <div id="chartMensual" class="chart-container"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <h3>Ventas por Categoría (S/)</h3>
+            </div>
+            <div id="chartCategorias" class="chart-container"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <h3>Participación por Medio de Pago</h3>
+            </div>
+            <div id="chartMetodos" class="chart-container"></div>
+          </div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card">
+            <div class="card-header">
+              <h3>🚨 Alertas de Stock Crítico (Reposición Preventiva)</h3>
+              <button class="btn btn-sm btn-primary" onclick="switchView('inventario')">Ir a Inventario →</button>
+            </div>
+            <div class="table-wrap">
+              <table class="table" id="tblDashCriticos"></table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h3>🏆 Top Productos por Ingreso</h3>
+            </div>
+            <div class="table-wrap">
+              <table class="table" id="tblTopProductos"></table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VISTA 2: CAJA POS Y BOLETAS ==================== -->
+      <section id="view-pos" class="view">
+        <div class="pos-layout">
+          <div class="card pos-catalog">
+            <div class="card-header">
+              <h3>Catálogo de Productos (Stock en vivo)</h3>
+              <input type="text" id="posBuscar" class="input" placeholder="Buscar por SKU o nombre..." style="max-width:260px;" />
+            </div>
+            <div class="pos-grid" id="posGrid"></div>
+          </div>
+
+          <div class="card pos-checkout">
+            <div class="card-header">
+              <h3>Carrito y Emisión de Comprobante</h3>
+              <button class="btn btn-sm btn-ghost" id="btnVaciarCarrito">Vaciar</button>
+            </div>
+
+            <div class="cart-list" id="cartList">
+              <div class="empty-state">Agrega productos desde el catálogo</div>
+            </div>
+
+            <div class="totals-box">
+              <div class="tot-row"><span>Op. Gravada (Subtotal):</span><strong id="posSubtotal">S/ 0.00</strong></div>
+              <div class="tot-row"><span>IGV (18%):</span><strong id="posIgv">S/ 0.00</strong></div>
+              <div class="tot-row total-main"><span>TOTAL A PAGAR:</span><strong id="posTotal">S/ 0.00</strong></div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label>Comprobante</label>
+                <select id="posTipoComp" class="input">
+                  <option value="BOLETA">Boleta Electrónica (B001)</option>
+                  <option value="FACTURA">Factura Electrónica (F001 - Requiere RUC)</option>
+                  <option value="NOTA_VENTA">Nota de Venta (NV01)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Medio de pago</label>
+                <select id="posMetodo" class="input">
+                  <option value="Yape">Yape</option>
+                  <option value="Efectivo">Efectivo</option>
+                  <option value="Plin">Plin</option>
+                  <option value="Tarjeta">Tarjeta</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Turno</label>
+                <select id="posTurno" class="input">
+                  <option value="Manana">Mañana</option>
+                  <option value="Tarde/Noche">Tarde/Noche</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label>Cliente registrado</label>
+                <select id="posCliente" class="input"></select>
+              </div>
+            </div>
+
+            <details class="quick-client">
+              <summary>+ Registrar nuevo cliente (DNI / RUC)</summary>
+              <div class="form-grid" style="margin-top:8px;">
+                <input id="newCliDoc" class="input" placeholder="DNI (8) o RUC (11)" />
+                <input id="newCliNombre" class="input" placeholder="Nombre o Razón Social" />
+                <input id="newCliDir" class="input" placeholder="Dirección en Comas / Lima" />
+                <input id="newCliTel" class="input" placeholder="Teléfono / WhatsApp" />
+              </div>
+            </details>
+
+            <div class="dispatch-toggle-box">
+              <label class="checkbox-label">
+                <input type="checkbox" id="posReqDespacho" />
+                <span><strong>🚚 Enviar a módulo de Despacho</strong> (Delivery Local o Recojo en Tienda)</span>
+              </label>
+              <div id="posDespachoFields" class="form-grid hidden" style="margin-top:10px;">
+                <div class="form-field">
+                  <label>Modalidad</label>
+                  <select id="posDespMod" class="input">
+                    <option value="DELIVERY_LOCAL">Delivery Local (Comas)</option>
+                    <option value="RECOJO_TIENDA">Recojo en Tienda</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label>Repartidor</label>
+                  <select id="posDespRep" class="input"></select>
+                </div>
+                <div class="form-field span-2">
+                  <label>Dirección de entrega</label>
+                  <input id="posDespDir" class="input" placeholder="Ej: Av. Universitaria 4580, Comas" />
+                </div>
+                <div class="form-field span-2">
+                  <label>Referencia / Nota de despacho</label>
+                  <input id="posDespObs" class="input" placeholder="Ej: Tocar timbre portón azul / Llamar al llegar" />
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary btn-block" id="btnEmitirVenta">
+              🧾 Emitir Comprobante y Descontar Stock
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VISTA 3: GESTIÓN DE INVENTARIO ==================== -->
+      <section id="view-inventario" class="view">
+        <div class="kpi-grid" id="invKpis"></div>
+
+        <div class="tabs no-print">
+          <button class="tab active" data-invtab="stock">📋 Stock y Alertas</button>
+          <button class="tab" data-invtab="kardex">📒 Kardex (Movimientos)</button>
+          <button class="tab" data-invtab="ordenes">📑 Órdenes de Reposición</button>
+          <button class="tab" data-invtab="nuevo">➕ Nuevo Producto</button>
+        </div>
+
+        <div id="invtab-stock" class="invtab active card">
+          <div class="card-header">
+            <h3>Control de Existencias y Umbrales de Stock Mínimo</h3>
+            <div class="inline-controls">
+              <input id="invBuscar" class="input" placeholder="Buscar SKU o producto..." />
+              <select id="invFiltroEstado" class="input">
+                <option value="TODOS">Todos los estados</option>
+                <option value="Critico - Reponer">Solo Crítico</option>
+                <option value="Alerta">Solo Alerta</option>
+                <option value="Optimo">Solo Óptimo</option>
+              </select>
+              <button class="btn btn-primary" id="btnAbrirMovModal">+ Registrar Movimiento</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table" id="tblInventario"></table>
+          </div>
+        </div>
+
+        <div id="invtab-kardex" class="invtab card">
+          <div class="card-header">
+            <h3>Kardex de Movimientos de Almacén (Trazabilidad Completa)</h3>
+            <select id="kardexFiltroProd" class="input" style="max-width:300px;"></select>
+          </div>
+          <div class="table-wrap">
+            <table class="table" id="tblKardex"></table>
+          </div>
+        </div>
+
+        <div id="invtab-ordenes" class="invtab card">
+          <div class="card-header">
+            <h3>Órdenes de Compra / Reposición a Proveedores</h3>
+            <span class="pill">Al marcar "Recibir" ingresa automáticamente al Kardex</span>
+          </div>
+          <div class="table-wrap">
+            <table class="table" id="tblOrdenes"></table>
+          </div>
+        </div>
+
+        <div id="invtab-nuevo" class="invtab card">
+          <div class="card-header"><h3>Registrar Nuevo Producto en Catálogo Maestro</h3></div>
+          <form id="formNuevoProd" class="form-grid" style="max-width:780px;">
+            <div class="form-field"><label>SKU *</label><input name="sku" class="input" placeholder="SKU-025" required /></div>
+            <div class="form-field"><label>Nombre del Producto *</label><input name="nombre_producto" class="input" placeholder="Ej: Café Instantáneo Frasco 170 g" required /></div>
+            <div class="form-field"><label>Categoría *</label><select name="id_categoria" id="npCat" class="input" required></select></div>
+            <div class="form-field"><label>Proveedor *</label><select name="id_proveedor" id="npProv" class="input" required></select></div>
+            <div class="form-field"><label>Precio Venta (S/) *</label><input name="precio_venta" type="number" step="0.01" min="0.1" class="input" required /></div>
+            <div class="form-field"><label>Costo Unitario (S/) *</label><input name="costo_unitario" type="number" step="0.01" min="0" class="input" required /></div>
+            <div class="form-field"><label>Stock Mínimo *</label><input name="stock_minimo" type="number" min="1" value="10" class="input" required /></div>
+            <div class="form-field"><label>Stock Inicial</label><input name="stock_inicial" type="number" min="0" value="20" class="input" required /></div>
+            <div class="form-field"><label>Unidad de Medida</label><input name="unidad_medida" class="input" value="UND" /></div>
+            <div class="form-field" style="align-self:end;"><button type="submit" class="btn btn-primary">Guardar Producto</button></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- ==================== VISTA 4: BOLETAS Y FACTURAS ==================== -->
+      <section id="view-comprobantes" class="view">
+        <div class="kpi-grid" id="compKpis"></div>
+        <div class="card">
+          <div class="card-header">
+            <h3>Registro de Comprobantes Electrónicos (Boletas y Facturas)</h3>
+            <div class="inline-controls">
+              <input id="compBuscar" class="input" placeholder="Serie, cliente o DNI/RUC..." />
+              <select id="compTipo" class="input">
+                <option value="TODOS">Todos los tipos</option>
+                <option value="BOLETA">Boletas (B001)</option>
+                <option value="FACTURA">Facturas (F001)</option>
+                <option value="NOTA_VENTA">Notas de Venta</option>
+              </select>
+              <select id="compEstado" class="input">
+                <option value="TODOS">Todos los estados</option>
+                <option value="EMITIDA">Emitidas</option>
+                <option value="ANULADA">Anuladas</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="table" id="tblComprobantes"></table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VISTA 5: DESPACHOS Y ENTREGAS ==================== -->
+      <section id="view-despachos" class="view">
+        <div class="kpi-grid" id="despKpis"></div>
+
+        <div class="card no-print" style="margin-bottom:16px;">
+          <div class="card-header" style="margin-bottom:0;">
+            <h3>Tablero Operativo de Despachos (Conectado a Boletas y Almacén)</h3>
+            <div class="inline-controls">
+              <select id="despFiltroMod" class="input">
+                <option value="TODOS">Todas las modalidades</option>
+                <option value="DELIVERY_LOCAL">Delivery Local</option>
+                <option value="RECOJO_TIENDA">Recojo en Tienda</option>
+              </select>
+              <button class="btn btn-primary" onclick="switchView('pos')">+ Nueva Venta con Despacho</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="kanban-board" id="kanbanDespachos"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL: BOLETA / FACTURA IMPRIMIBLE -->
+  <div id="modalComprobante" class="modal hidden">
+    <div class="modal-backdrop" onclick="closeModal('modalComprobante')"></div>
+    <div class="modal-card modal-voucher">
+      <div class="modal-actions no-print">
+        <h3>Vista Previa de Comprobante Electrónico</h3>
+        <div>
+          <button class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+          <button class="btn btn-ghost btn-sm" onclick="closeModal('modalComprobante')">✕ Cerrar</button>
+        </div>
+      </div>
+      <div id="voucherContent" class="voucher-paper"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: MOVIMIENTO DE INVENTARIO -->
+  <div id="modalMovimiento" class="modal hidden no-print">
+    <div class="modal-backdrop" onclick="closeModal('modalMovimiento')"></div>
+    <div class="modal-card">
+      <div class="modal-actions">
+        <h3>Registrar Movimiento de Inventario (Kardex)</h3>
+        <button class="btn btn-ghost btn-sm" onclick="closeModal('modalMovimiento')">✕</button>
+      </div>
+      <form id="formMovimiento" class="form-grid">
+        <div class="form-field span-2">
+          <label>Producto *</label>
+          <select id="movProd" class="input" required></select>
+        </div>
+        <div class="form-field">
+          <label>Tipo de Movimiento *</label>
+          <select id="movTipo" class="input" required>
+            <option value="Compra">Compra (Entrada +)</option>
+            <option value="Ajuste (+)">Ajuste Positivo (Entrada +)</option>
+            <option value="Devolucion">Devolución (Entrada +)</option>
+            <option value="Merma">Merma / Vencido (Salida -)</option>
+            <option value="Ajuste (-)">Ajuste Negativo (Salida -)</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>Cantidad *</label>
+          <input id="movCant" type="number" min="1" value="10" class="input" required />
+        </div>
+        <div class="form-field">
+          <label>Referencia (Guía / OC)</label>
+          <input id="movRef" class="input" placeholder="Ej: GR-001-452" />
+        </div>
+        <div class="form-field">
+          <label>Observación</label>
+          <input id="movObs" class="input" placeholder="Motivo del movimiento" />
+        </div>
+        <div class="form-field span-2" style="text-align:right;">
+          <button type="button" class="btn btn-ghost" onclick="closeModal('modalMovimiento')">Cancelar</button>
+          <button type="submit" class="btn btn-primary">Guardar Movimiento</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: GUÍA DE DESPACHO -->
+  <div id="modalGuia" class="modal hidden">
+    <div class="modal-backdrop" onclick="closeModal('modalGuia')"></div>
+    <div class="modal-card modal-voucher">
+      <div class="modal-actions no-print">
+        <h3>Guía de Despacho y Entrega</h3>
+        <div>
+          <button class="btn btn-primary btn-sm" onclick="window.print()">🖨️ Imprimir Guía</button>
+          <button class="btn btn-ghost btn-sm" onclick="closeModal('modalGuia')">✕ Cerrar</button>
+        </div>
+      </div>
+      <div id="guiaContent" class="voucher-paper"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

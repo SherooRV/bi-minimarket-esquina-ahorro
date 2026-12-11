@@ -1,0 +1,148 @@
+================================================================================
+MEDIDAS DAX COMPLETAS — MINIMARKET "LA ESQUINA DEL AHORRO S.A.C."
+Módulos: Ventas & Rentabilidad | Inventario & Reposición | Boletas/IGV | Despachos
+================================================================================
+
+-- -----------------------------------------------------------------------------
+-- 1. VENTAS Y RENTABILIDAD (Tabla sugerida: detalle_ventas o tabla _Medidas)
+-- -----------------------------------------------------------------------------
+
+Ventas Totales =
+SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[precio_unitario])
+
+Costo Total =
+SUMX(detalle_ventas, detalle_ventas[cantidad] * detalle_ventas[costo_unitario])
+
+Margen Bruto S/ =
+[Ventas Totales] - [Costo Total]
+
+Margen Bruto % =
+DIVIDE([Margen Bruto S/], [Ventas Totales], 0)
+
+Unidades Vendidas =
+SUM(detalle_ventas[cantidad])
+
+Total Transacciones =
+DISTINCTCOUNT(ventas[id_venta])
+
+Ticket Promedio =
+DIVIDE([Ventas Totales], [Total Transacciones], 0)
+
+Ventas Mes Anterior =
+CALCULATE([Ventas Totales], DATEADD(DIM_TIEMPO[Fecha], -1, MONTH))
+
+Variacion Mensual % =
+DIVIDE([Ventas Totales] - [Ventas Mes Anterior], [Ventas Mes Anterior], 0)
+
+-- -----------------------------------------------------------------------------
+-- 2. GESTIÓN DE INVENTARIO Y REPOSICIÓN (movimientos_inventario / productos)
+-- -----------------------------------------------------------------------------
+
+Stock Actual =
+VAR ProdActual = MAX(productos[id_producto])
+VAR UltimoID =
+    CALCULATE(
+        MAX(movimientos_inventario[id_movimiento]),
+        FILTER(
+            ALL(movimientos_inventario),
+            movimientos_inventario[id_producto] = ProdActual
+        )
+    )
+RETURN
+CALCULATE(
+    SUM(movimientos_inventario[stock_actual]),
+    FILTER(
+        ALL(movimientos_inventario),
+        movimientos_inventario[id_producto] = ProdActual &&
+        movimientos_inventario[id_movimiento] = UltimoID
+    )
+)
+
+Estado Stock =
+VAR Stock = [Stock Actual]
+VAR Minimo = MAX(productos[stock_minimo])
+RETURN
+IF(
+    NOT ISBLANK(Stock),
+    SWITCH(
+        TRUE(),
+        Stock <= Minimo, "Critico - Reponer",
+        Stock <= ROUNDUP(Minimo * 1.35, 0), "Alerta - Proximo a minimo",
+        "Optimo"
+    )
+)
+
+Productos en Stock Critico =
+COUNTROWS(
+    FILTER(
+        VALUES(productos[id_producto]),
+        [Stock Actual] <= CALCULATE(MAX(productos[stock_minimo]))
+    )
+)
+
+Valorizacion Inventario S/ =
+SUMX(
+    VALUES(productos[id_producto]),
+    [Stock Actual] * CALCULATE(MAX(productos[costo_unitario]))
+)
+
+Unidades a Reponer =
+SUMX(
+    VALUES(productos[id_producto]),
+    VAR Stock = [Stock Actual]
+    VAR Objetivo = CALCULATE(MAX(productos[stock_minimo])) * 2
+    RETURN IF(Stock <= CALCULATE(MAX(productos[stock_minimo])), MAX(0, Objetivo - Stock), 0)
+)
+
+Rotacion Inventario =
+DIVIDE([Costo Total], [Valorizacion Inventario S/], 0)
+
+-- -----------------------------------------------------------------------------
+-- 3. COMPROBANTES ELECTRÓNICOS (BOLETAS Y FACTURAS — Tabla: comprobantes)
+-- -----------------------------------------------------------------------------
+
+Comprobantes Emitidos =
+CALCULATE(COUNTROWS(comprobantes), comprobantes[estado] = "EMITIDA")
+
+Total Boletas =
+CALCULATE(COUNTROWS(comprobantes), comprobantes[tipo_comprobante] = "BOLETA", comprobantes[estado] = "EMITIDA")
+
+Total Facturas =
+CALCULATE(COUNTROWS(comprobantes), comprobantes[tipo_comprobante] = "FACTURA", comprobantes[estado] = "EMITIDA")
+
+Subtotal Gravado S/ =
+CALCULATE(SUM(comprobantes[subtotal]), comprobantes[estado] = "EMITIDA")
+
+IGV Recaudado S/ =
+CALCULATE(SUM(comprobantes[igv]), comprobantes[estado] = "EMITIDA")
+
+Total Facturado S/ =
+CALCULATE(SUM(comprobantes[total]), comprobantes[estado] = "EMITIDA")
+
+-- -----------------------------------------------------------------------------
+-- 4. GESTIÓN DE DESPACHOS Y CUMPLIMIENTO (Tabla: despachos)
+-- -----------------------------------------------------------------------------
+
+Total Despachos =
+COUNTROWS(despachos)
+
+Despachos Entregados =
+CALCULATE(COUNTROWS(despachos), despachos[estado] = "ENTREGADO")
+
+Despachos Activos =
+CALCULATE(
+    COUNTROWS(despachos),
+    despachos[estado] IN {"PENDIENTE", "EN_PREPARACION", "EN_CAMINO"}
+)
+
+Tasa Cumplimiento Despacho % =
+DIVIDE([Despachos Entregados], CALCULATE(COUNTROWS(despachos), despachos[estado] <> "CANCELADO"), 0)
+
+Tiempo Promedio Entrega (min) =
+CALCULATE(AVERAGE(despachos[tiempo_entrega_min]), despachos[estado] = "ENTREGADO")
+
+Despachos Delivery =
+CALCULATE(COUNTROWS(despachos), despachos[modalidad] = "DELIVERY_LOCAL")
+
+Despachos Recojo Tienda =
+CALCULATE(COUNTROWS(despachos), despachos[modalidad] = "RECOJO_TIENDA")
