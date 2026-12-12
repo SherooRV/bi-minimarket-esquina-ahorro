@@ -19,10 +19,10 @@ ASSETS = REPO / "docs" / "assets"
 OUT_DOCX = REPO / "docs" / "Proyecto_Final_La_Esquina_del_Ahorro_UTP.docx"
 OUT_PDF = REPO / "docs" / "Proyecto_Final_La_Esquina_del_Ahorro_UTP.pdf"
 
-DARK_GREEN = RGBColor(15, 41, 30)     # #0f291e
-TEAL = RGBColor(15, 118, 110)         # #0f766e
-NAVY = RGBColor(15, 23, 42)           # #0f172a
-MUTED = RGBColor(71, 85, 105)         # #475569
+DARK_GREEN = RGBColor(17, 24, 39)     # Negro / gris muy oscuro (#111827) para H1 y títulos
+TEAL = RGBColor(55, 65, 81)           # Gris oscuro (#374151) para H2
+NAVY = RGBColor(31, 41, 55)           # Gris carbón (#1F2937) para H3
+MUTED = RGBColor(107, 114, 128)       # Gris medio (#6B7280) para notas y pie de página
 
 
 def set_cell_shading(cell, hex_color):
@@ -30,12 +30,12 @@ def set_cell_shading(cell, hex_color):
     cell._tc.get_or_add_tcPr().append(shading)
 
 
-def set_table_borders(table, color="CBD5E1"):
+def set_table_borders(table, color="D1D5DB"):
     tblPr = table._tbl.tblPr
     borders = parse_xml(
         f'<w:tblBorders {nsdecls("w")}>'
-        f'<w:top w:val="single" w:sz="6" w:space="0" w:color="{color}"/>'
-        f'<w:bottom w:val="single" w:sz="8" w:space="0" w:color="0F291E"/>'
+        f'<w:top w:val="single" w:sz="6" w:space="0" w:color="374151"/>'
+        f'<w:bottom w:val="single" w:sz="8" w:space="0" w:color="111827"/>'
         f'<w:insideH w:val="single" w:sz="4" w:space="0" w:color="{color}"/>'
         f'<w:left w:val="none"/><w:right w:val="none"/><w:insideV w:val="none"/>'
         f'</w:tblBorders>'
@@ -198,7 +198,7 @@ def add_styled_table(doc, headers, rows, col_widths=None, font_size=9.5):
     trPr.append(parse_xml(f'<w:tblHeader {nsdecls("w")}/>'))
     for i, h in enumerate(headers):
         cell = hdr_cells[i]
-        set_cell_shading(cell, "0F291E")
+        set_cell_shading(cell, "262626")
         cell.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
         p = cell.paragraphs[0]
         p.alignment = WD_ALIGN_PARAGRAPH.LEFT
@@ -212,7 +212,7 @@ def add_styled_table(doc, headers, rows, col_widths=None, font_size=9.5):
 
     for r_idx, row in enumerate(rows):
         cells = table.rows[r_idx + 1].cells
-        bg = "F8FAFC" if r_idx % 2 == 1 else "FFFFFF"
+        bg = "F3F4F6" if r_idx % 2 == 1 else "FFFFFF"
         for c_idx, val in enumerate(row):
             cell = cells[c_idx]
             set_cell_shading(cell, bg)
@@ -301,11 +301,11 @@ def build_doc():
             26,
         ),
         ("Integrantes:", 12, True, 6),
-        ("Raymundo Vallejos, Sheroo Jesus", 12, False, 2),
-        ("Bruno Nicolas [Completar Apellidos]", 12, False, 2),
-        ("Junior [Completar Apellidos]", 12, False, 2),
-        ("Leonardo [Completar Apellidos]", 12, False, 2),
-        ("Sebastian [Completar Apellidos]", 12, False, 18),
+        ("Cusi Espinoza, Sebastian", 12, False, 2),
+        ("Guerra Quispe, Bruno Nicolas", 12, False, 2),
+        ("Leon Soles, Leonardo Francisco", 12, False, 2),
+        ("Mendoza Ventura, Emerson Junior", 12, False, 2),
+        ("Raymundo Vallejos, Sheroo Jesus", 12, False, 18),
         ("Docente:", 12, True, 2),
         ("Mg. Gómez Lozano, Pedro Jesús Alberto", 12, False, 16),
         ("Ciclo Académico:", 12, True, 2),
