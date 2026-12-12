@@ -1,0 +1,5756 @@
+{
+  "categorias": [
+    {
+      "id_categoria": 1,
+      "nombre_categoria": "Abarrotes"
+    },
+    {
+      "id_categoria": 2,
+      "nombre_categoria": "Bebidas"
+    },
+    {
+      "id_categoria": 3,
+      "nombre_categoria": "Lacteos"
+    },
+    {
+      "id_categoria": 4,
+      "nombre_categoria": "Limpieza"
+    },
+    {
+      "id_categoria": 5,
+      "nombre_categoria": "Panaderia y Snacks"
+    },
+    {
+      "id_categoria": 6,
+      "nombre_categoria": "Cuidado Personal"
+    }
+  ],
+  "proveedores": [
+    {
+      "id_proveedor": 1,
+      "razon_social": "Distribuidora Lima Norte S.A.C.",
+      "ruc": "20512345678",
+      "telefono": "987654321",
+      "correo": "ventas@limanorte.pe"
+    },
+    {
+      "id_proveedor": 2,
+      "razon_social": "Comercializadora Andina E.I.R.L.",
+      "ruc": "20601122334",
+      "telefono": "945112233",
+      "correo": "pedidos@andina.pe"
+    },
+    {
+      "id_proveedor": 3,
+      "razon_social": "Insumos del Hogar S.A.",
+      "ruc": "20498877665",
+      "telefono": "991223344",
+      "correo": "contacto@insumoshogar.pe"
+    },
+    {
+      "id_proveedor": 4,
+      "razon_social": "Alicorp Distribucion Comas S.A.C.",
+      "ruc": "20554433221",
+      "telefono": "984556677",
+      "correo": "comas@alicorpdist.pe"
+    },
+    {
+      "id_proveedor": 5,
+      "razon_social": "Panificadora y Snacks del Norte S.R.L.",
+      "ruc": "20608899112",
+      "telefono": "977334455",
+      "correo": "despachos@pannorte.pe"
+    },
+    {
+      "id_proveedor": 6,
+      "razon_social": "Higiene & Bienestar Peru S.A.C.",
+      "ruc": "20537788990",
+      "telefono": "966221100",
+      "correo": "comercial@higienebienestar.pe"
+    }
+  ],
+  "productos": [
+    {
+      "id_producto": 1,
+      "sku": "SKU-001",
+      "nombre_producto": "Arroz Superior Bolsa 5 kg",
+      "id_categoria": 1,
+      "id_proveedor": 1,
+      "precio_venta": 21.5,
+      "costo_unitario": 17.2,
+      "stock_minimo": 12,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 2,
+      "sku": "SKU-002",
+      "nombre_producto": "Aceite Vegetal Botella 900 ml",
+      "id_categoria": 1,
+      "id_proveedor": 1,
+      "precio_venta": 8.9,
+      "costo_unitario": 6.8,
+      "stock_minimo": 15,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 3,
+      "sku": "SKU-003",
+      "nombre_producto": "Gaseosa Sabor Naranja 1.5 L",
+      "id_categoria": 2,
+      "id_proveedor": 2,
+      "precio_venta": 5.5,
+      "costo_unitario": 3.8,
+      "stock_minimo": 18,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 4,
+      "sku": "SKU-004",
+      "nombre_producto": "Agua Mineral Sin Gas 625 ml",
+      "id_categoria": 2,
+      "id_proveedor": 2,
+      "precio_venta": 2.0,
+      "costo_unitario": 1.1,
+      "stock_minimo": 20,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 5,
+      "sku": "SKU-005",
+      "nombre_producto": "Leche Evaporada Tarro 400 g",
+      "id_categoria": 3,
+      "id_proveedor": 1,
+      "precio_venta": 4.2,
+      "costo_unitario": 3.3,
+      "stock_minimo": 15,
+      "unidad_medida": "TARRO",
+      "activo": 1
+    },
+    {
+      "id_producto": 6,
+      "sku": "SKU-006",
+      "nombre_producto": "Detergente en Polvo Bolsa 800 g",
+      "id_categoria": 4,
+      "id_proveedor": 3,
+      "precio_venta": 9.5,
+      "costo_unitario": 6.9,
+      "stock_minimo": 10,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 7,
+      "sku": "SKU-007",
+      "nombre_producto": "Azucar Rubia Domestica 1 kg",
+      "id_categoria": 1,
+      "id_proveedor": 4,
+      "precio_venta": 4.6,
+      "costo_unitario": 3.5,
+      "stock_minimo": 18,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 8,
+      "sku": "SKU-008",
+      "nombre_producto": "Fideos Tallarin Grueso 500 g",
+      "id_categoria": 1,
+      "id_proveedor": 4,
+      "precio_venta": 3.4,
+      "costo_unitario": 2.4,
+      "stock_minimo": 15,
+      "unidad_medida": "PAQUETE",
+      "activo": 1
+    },
+    {
+      "id_producto": 9,
+      "sku": "SKU-009",
+      "nombre_producto": "Atun Filete en Aceite Lata 170 g",
+      "id_categoria": 1,
+      "id_proveedor": 1,
+      "precio_venta": 6.8,
+      "costo_unitario": 5.1,
+      "stock_minimo": 14,
+      "unidad_medida": "LATA",
+      "activo": 1
+    },
+    {
+      "id_producto": 10,
+      "sku": "SKU-010",
+      "nombre_producto": "Menestra Lenteja Calidad Extra 500 g",
+      "id_categoria": 1,
+      "id_proveedor": 4,
+      "precio_venta": 5.2,
+      "costo_unitario": 3.9,
+      "stock_minimo": 12,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 11,
+      "sku": "SKU-011",
+      "nombre_producto": "Gaseosa Cola Negra 2.25 L",
+      "id_categoria": 2,
+      "id_proveedor": 2,
+      "precio_venta": 8.5,
+      "costo_unitario": 6.2,
+      "stock_minimo": 16,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 12,
+      "sku": "SKU-012",
+      "nombre_producto": "Jugo Nectar Durazno Caja 1 L",
+      "id_categoria": 2,
+      "id_proveedor": 2,
+      "precio_venta": 5.2,
+      "costo_unitario": 3.7,
+      "stock_minimo": 14,
+      "unidad_medida": "CAJA",
+      "activo": 1
+    },
+    {
+      "id_producto": 13,
+      "sku": "SKU-013",
+      "nombre_producto": "Bebida Rehidratante Mora 500 ml",
+      "id_categoria": 2,
+      "id_proveedor": 2,
+      "precio_venta": 3.5,
+      "costo_unitario": 2.3,
+      "stock_minimo": 18,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 14,
+      "sku": "SKU-014",
+      "nombre_producto": "Yogurt Bebible Fresa 1 kg",
+      "id_categoria": 3,
+      "id_proveedor": 1,
+      "precio_venta": 7.9,
+      "costo_unitario": 6.0,
+      "stock_minimo": 12,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 15,
+      "sku": "SKU-015",
+      "nombre_producto": "Mantequilla con Sal Barra 200 g",
+      "id_categoria": 3,
+      "id_proveedor": 1,
+      "precio_venta": 8.2,
+      "costo_unitario": 6.4,
+      "stock_minimo": 10,
+      "unidad_medida": "BARRA",
+      "activo": 1
+    },
+    {
+      "id_producto": 16,
+      "sku": "SKU-016",
+      "nombre_producto": "Queso Fresco Pasteurizado 250 g",
+      "id_categoria": 3,
+      "id_proveedor": 1,
+      "precio_venta": 7.5,
+      "costo_unitario": 5.7,
+      "stock_minimo": 10,
+      "unidad_medida": "PAQUETE",
+      "activo": 1
+    },
+    {
+      "id_producto": 17,
+      "sku": "SKU-017",
+      "nombre_producto": "Lejia Desinfectante Botella 1 L",
+      "id_categoria": 4,
+      "id_proveedor": 3,
+      "precio_venta": 4.8,
+      "costo_unitario": 3.2,
+      "stock_minimo": 15,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 18,
+      "sku": "SKU-018",
+      "nombre_producto": "Lavavajillas Liquido Limon 750 ml",
+      "id_categoria": 4,
+      "id_proveedor": 3,
+      "precio_venta": 7.2,
+      "costo_unitario": 5.1,
+      "stock_minimo": 12,
+      "unidad_medida": "BOTELLA",
+      "activo": 1
+    },
+    {
+      "id_producto": 19,
+      "sku": "SKU-019",
+      "nombre_producto": "Pan de Molde Blanco Bolsa 480 g",
+      "id_categoria": 5,
+      "id_proveedor": 5,
+      "precio_venta": 7.5,
+      "costo_unitario": 5.6,
+      "stock_minimo": 12,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 20,
+      "sku": "SKU-020",
+      "nombre_producto": "Galletas Soda Pack x6",
+      "id_categoria": 5,
+      "id_proveedor": 5,
+      "precio_venta": 4.5,
+      "costo_unitario": 3.2,
+      "stock_minimo": 20,
+      "unidad_medida": "PACK",
+      "activo": 1
+    },
+    {
+      "id_producto": 21,
+      "sku": "SKU-021",
+      "nombre_producto": "Papas Fritas Clasicas Familiar 140 g",
+      "id_categoria": 5,
+      "id_proveedor": 5,
+      "precio_venta": 6.5,
+      "costo_unitario": 4.6,
+      "stock_minimo": 14,
+      "unidad_medida": "BOLSA",
+      "activo": 1
+    },
+    {
+      "id_producto": 22,
+      "sku": "SKU-022",
+      "nombre_producto": "Papel Higienico Doble Hoja x4",
+      "id_categoria": 6,
+      "id_proveedor": 6,
+      "precio_venta": 6.9,
+      "costo_unitario": 5.0,
+      "stock_minimo": 16,
+      "unidad_medida": "PACK",
+      "activo": 1
+    },
+    {
+      "id_producto": 23,
+      "sku": "SKU-023",
+      "nombre_producto": "Jabon de Tocador Pack x3",
+      "id_categoria": 6,
+      "id_proveedor": 6,
+      "precio_venta": 7.8,
+      "costo_unitario": 5.7,
+      "stock_minimo": 12,
+      "unidad_medida": "PACK",
+      "activo": 1
+    },
+    {
+      "id_producto": 24,
+      "sku": "SKU-024",
+      "nombre_producto": "Shampoo Nutritivo Frasco 400 ml",
+      "id_categoria": 6,
+      "id_proveedor": 6,
+      "precio_venta": 14.9,
+      "costo_unitario": 11.2,
+      "stock_minimo": 10,
+      "unidad_medida": "FRASCO",
+      "activo": 1
+    }
+  ],
+  "clientes": [
+    {
+      "id_cliente": 1,
+      "tipo_documento": "SIN_DOC",
+      "numero_documento": "00000000",
+      "nombre_razon_social": "Cliente Varios",
+      "direccion": "Mostrador - Av. Universitaria 4520, Comas",
+      "telefono": ""
+    },
+    {
+      "id_cliente": 2,
+      "tipo_documento": "DNI",
+      "numero_documento": "45891234",
+      "nombre_razon_social": "Maria Elena Quispe Rojas",
+      "direccion": "Jr. Los Laureles 214, Urb. El Retablo, Comas",
+      "telefono": "987112233"
+    },
+    {
+      "id_cliente": 3,
+      "tipo_documento": "DNI",
+      "numero_documento": "72345678",
+      "nombre_razon_social": "Carlos Alberto Mendoza Paredes",
+      "direccion": "Av. Tupac Amaru Km 11.5 Mz C Lt 8, Comas",
+      "telefono": "991234567"
+    },
+    {
+      "id_cliente": 4,
+      "tipo_documento": "DNI",
+      "numero_documento": "41987654",
+      "nombre_razon_social": "Rosa Angelica Huaman Flores",
+      "direccion": "Ca. Las Palmeras 142, Urb. San Agustin, Comas",
+      "telefono": "945678912"
+    },
+    {
+      "id_cliente": 5,
+      "tipo_documento": "DNI",
+      "numero_documento": "75432198",
+      "nombre_razon_social": "Jose Luis Torres Salazar",
+      "direccion": "Av. Belaunde Oeste 389, Comas",
+      "telefono": "976543210"
+    },
+    {
+      "id_cliente": 6,
+      "tipo_documento": "DNI",
+      "numero_documento": "48123987",
+      "nombre_razon_social": "Lucia Fernanda Vargas Chavez",
+      "direccion": "Jr. Puno 518, Urb. La Pascana, Comas",
+      "telefono": "982345678"
+    },
+    {
+      "id_cliente": 7,
+      "tipo_documento": "RUC",
+      "numero_documento": "20604512891",
+      "nombre_razon_social": "Restaurante El Sabor Norteno S.A.C.",
+      "direccion": "Av. Universitaria 4610, Comas",
+      "telefono": "998765432"
+    },
+    {
+      "id_cliente": 8,
+      "tipo_documento": "RUC",
+      "numero_documento": "10432198765",
+      "nombre_razon_social": "Bodega y Jugueria Dona Carmen",
+      "direccion": "Av. Mexico 720, Comas",
+      "telefono": "965432189"
+    },
+    {
+      "id_cliente": 9,
+      "tipo_documento": "DNI",
+      "numero_documento": "70112233",
+      "nombre_razon_social": "Diego Armando Castillo Vega",
+      "direccion": "Ca. Los Claveles 305, Urb. San Felipe, Comas",
+      "telefono": "954321876"
+    },
+    {
+      "id_cliente": 10,
+      "tipo_documento": "RUC",
+      "numero_documento": "20548791234",
+      "nombre_razon_social": "Catering Eventos Norte E.I.R.L.",
+      "direccion": "Av. Micaela Bastidas 812, Comas",
+      "telefono": "993214567"
+    }
+  ],
+  "ventas": [
+    {
+      "id_venta": 1,
+      "fecha_venta": "2026-01-04 11:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 2,
+      "fecha_venta": "2026-01-09 19:42:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 3,
+      "fecha_venta": "2026-01-15 09:25:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 4,
+      "fecha_venta": "2026-01-21 20:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 5,
+      "fecha_venta": "2026-01-27 12:34:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 6,
+      "fecha_venta": "2026-02-04 10:25:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 7,
+      "fecha_venta": "2026-02-09 19:50:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 8,
+      "fecha_venta": "2026-02-15 12:18:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 9,
+      "fecha_venta": "2026-02-21 18:34:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 10,
+      "fecha_venta": "2026-02-27 12:05:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 11,
+      "fecha_venta": "2026-03-04 12:25:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 12,
+      "fecha_venta": "2026-03-09 21:34:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 13,
+      "fecha_venta": "2026-03-15 10:50:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 14,
+      "fecha_venta": "2026-03-21 21:50:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 15,
+      "fecha_venta": "2026-03-27 12:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 16,
+      "fecha_venta": "2026-04-04 08:05:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 17,
+      "fecha_venta": "2026-04-09 21:25:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 18,
+      "fecha_venta": "2026-04-15 09:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 19,
+      "fecha_venta": "2026-04-21 20:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 20,
+      "fecha_venta": "2026-04-27 11:25:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 21,
+      "fecha_venta": "2026-05-04 11:55:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 22,
+      "fecha_venta": "2026-05-09 18:18:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 23,
+      "fecha_venta": "2026-05-15 08:18:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 24,
+      "fecha_venta": "2026-05-21 18:42:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 25,
+      "fecha_venta": "2026-05-27 12:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 26,
+      "fecha_venta": "2026-06-04 08:18:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 27,
+      "fecha_venta": "2026-06-09 21:05:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 28,
+      "fecha_venta": "2026-06-15 08:12:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 29,
+      "fecha_venta": "2026-06-21 17:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 30,
+      "fecha_venta": "2026-06-27 09:25:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 31,
+      "fecha_venta": "2026-07-04 08:55:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 32,
+      "fecha_venta": "2026-07-09 21:25:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 33,
+      "fecha_venta": "2026-07-15 10:55:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 34,
+      "fecha_venta": "2026-07-21 17:18:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 35,
+      "fecha_venta": "2026-07-27 11:50:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 36,
+      "fecha_venta": "2026-08-04 10:50:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 37,
+      "fecha_venta": "2026-08-09 18:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 38,
+      "fecha_venta": "2026-08-15 08:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 39,
+      "fecha_venta": "2026-08-21 18:05:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 40,
+      "fecha_venta": "2026-08-27 10:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 41,
+      "fecha_venta": "2026-09-04 11:05:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 42,
+      "fecha_venta": "2026-09-09 20:25:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 43,
+      "fecha_venta": "2026-09-15 09:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 44,
+      "fecha_venta": "2026-09-21 21:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 45,
+      "fecha_venta": "2026-09-27 12:18:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 46,
+      "fecha_venta": "2026-10-04 10:34:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 47,
+      "fecha_venta": "2026-10-09 18:55:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 48,
+      "fecha_venta": "2026-10-15 09:12:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 49,
+      "fecha_venta": "2026-10-21 17:50:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 50,
+      "fecha_venta": "2026-10-27 08:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 51,
+      "fecha_venta": "2026-11-04 08:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 52,
+      "fecha_venta": "2026-11-09 17:05:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 53,
+      "fecha_venta": "2026-11-15 09:42:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 54,
+      "fecha_venta": "2026-11-21 20:12:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 55,
+      "fecha_venta": "2026-11-27 10:05:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 10,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 56,
+      "fecha_venta": "2026-12-02 12:55:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 57,
+      "fecha_venta": "2026-12-05 18:25:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Efectivo",
+      "id_cliente": 5,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 58,
+      "fecha_venta": "2026-12-07 08:05:00",
+      "turno": "Manana",
+      "metodo_pago": "Plin",
+      "id_cliente": 1,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 59,
+      "fecha_venta": "2026-12-09 17:42:00",
+      "turno": "Tarde/Noche",
+      "metodo_pago": "Tarjeta",
+      "id_cliente": 4,
+      "observaciones": "Venta registrada en caja POS"
+    },
+    {
+      "id_venta": 60,
+      "fecha_venta": "2026-12-11 09:50:00",
+      "turno": "Manana",
+      "metodo_pago": "Yape",
+      "id_cliente": 7,
+      "observaciones": "Venta registrada en caja POS"
+    }
+  ],
+  "detalle_ventas": [
+    {
+      "id_detalle_venta": 1,
+      "id_venta": 1,
+      "id_producto": 21,
+      "cantidad": 1,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 2,
+      "id_venta": 1,
+      "id_producto": 22,
+      "cantidad": 3,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 3,
+      "id_venta": 2,
+      "id_producto": 2,
+      "cantidad": 3,
+      "precio_unitario": 8.9,
+      "costo_unitario": 6.8
+    },
+    {
+      "id_detalle_venta": 4,
+      "id_venta": 2,
+      "id_producto": 12,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 5,
+      "id_venta": 2,
+      "id_producto": 9,
+      "cantidad": 2,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 6,
+      "id_venta": 3,
+      "id_producto": 20,
+      "cantidad": 4,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 7,
+      "id_venta": 3,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 8,
+      "id_venta": 3,
+      "id_producto": 10,
+      "cantidad": 3,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 9,
+      "id_venta": 3,
+      "id_producto": 16,
+      "cantidad": 4,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 10,
+      "id_venta": 4,
+      "id_producto": 13,
+      "cantidad": 6,
+      "precio_unitario": 3.5,
+      "costo_unitario": 2.3
+    },
+    {
+      "id_detalle_venta": 11,
+      "id_venta": 4,
+      "id_producto": 11,
+      "cantidad": 1,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 12,
+      "id_venta": 5,
+      "id_producto": 8,
+      "cantidad": 3,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 13,
+      "id_venta": 5,
+      "id_producto": 23,
+      "cantidad": 3,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 14,
+      "id_venta": 5,
+      "id_producto": 16,
+      "cantidad": 1,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 15,
+      "id_venta": 6,
+      "id_producto": 8,
+      "cantidad": 5,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 16,
+      "id_venta": 6,
+      "id_producto": 19,
+      "cantidad": 4,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 17,
+      "id_venta": 7,
+      "id_producto": 11,
+      "cantidad": 4,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 18,
+      "id_venta": 7,
+      "id_producto": 14,
+      "cantidad": 2,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 19,
+      "id_venta": 7,
+      "id_producto": 22,
+      "cantidad": 4,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 20,
+      "id_venta": 7,
+      "id_producto": 7,
+      "cantidad": 5,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 21,
+      "id_venta": 8,
+      "id_producto": 21,
+      "cantidad": 3,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 22,
+      "id_venta": 8,
+      "id_producto": 24,
+      "cantidad": 3,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 23,
+      "id_venta": 8,
+      "id_producto": 3,
+      "cantidad": 4,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 24,
+      "id_venta": 8,
+      "id_producto": 9,
+      "cantidad": 6,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 25,
+      "id_venta": 9,
+      "id_producto": 24,
+      "cantidad": 1,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 26,
+      "id_venta": 9,
+      "id_producto": 22,
+      "cantidad": 6,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 27,
+      "id_venta": 10,
+      "id_producto": 17,
+      "cantidad": 6,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 28,
+      "id_venta": 10,
+      "id_producto": 14,
+      "cantidad": 4,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 29,
+      "id_venta": 11,
+      "id_producto": 23,
+      "cantidad": 1,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 30,
+      "id_venta": 11,
+      "id_producto": 11,
+      "cantidad": 2,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 31,
+      "id_venta": 12,
+      "id_producto": 20,
+      "cantidad": 3,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 32,
+      "id_venta": 12,
+      "id_producto": 3,
+      "cantidad": 4,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 33,
+      "id_venta": 13,
+      "id_producto": 12,
+      "cantidad": 3,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 34,
+      "id_venta": 13,
+      "id_producto": 23,
+      "cantidad": 1,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 35,
+      "id_venta": 13,
+      "id_producto": 10,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 36,
+      "id_venta": 13,
+      "id_producto": 22,
+      "cantidad": 1,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 37,
+      "id_venta": 14,
+      "id_producto": 22,
+      "cantidad": 2,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 38,
+      "id_venta": 14,
+      "id_producto": 10,
+      "cantidad": 4,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 39,
+      "id_venta": 14,
+      "id_producto": 13,
+      "cantidad": 5,
+      "precio_unitario": 3.5,
+      "costo_unitario": 2.3
+    },
+    {
+      "id_detalle_venta": 40,
+      "id_venta": 14,
+      "id_producto": 3,
+      "cantidad": 6,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 41,
+      "id_venta": 15,
+      "id_producto": 4,
+      "cantidad": 1,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 42,
+      "id_venta": 15,
+      "id_producto": 7,
+      "cantidad": 2,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 43,
+      "id_venta": 15,
+      "id_producto": 8,
+      "cantidad": 1,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 44,
+      "id_venta": 16,
+      "id_producto": 24,
+      "cantidad": 6,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 45,
+      "id_venta": 16,
+      "id_producto": 11,
+      "cantidad": 1,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 46,
+      "id_venta": 16,
+      "id_producto": 9,
+      "cantidad": 2,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 47,
+      "id_venta": 16,
+      "id_producto": 1,
+      "cantidad": 6,
+      "precio_unitario": 21.5,
+      "costo_unitario": 17.2
+    },
+    {
+      "id_detalle_venta": 48,
+      "id_venta": 17,
+      "id_producto": 19,
+      "cantidad": 2,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 49,
+      "id_venta": 17,
+      "id_producto": 15,
+      "cantidad": 1,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 50,
+      "id_venta": 17,
+      "id_producto": 8,
+      "cantidad": 3,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 51,
+      "id_venta": 18,
+      "id_producto": 4,
+      "cantidad": 6,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 52,
+      "id_venta": 18,
+      "id_producto": 5,
+      "cantidad": 5,
+      "precio_unitario": 4.2,
+      "costo_unitario": 3.3
+    },
+    {
+      "id_detalle_venta": 53,
+      "id_venta": 18,
+      "id_producto": 19,
+      "cantidad": 6,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 54,
+      "id_venta": 18,
+      "id_producto": 20,
+      "cantidad": 6,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 55,
+      "id_venta": 19,
+      "id_producto": 1,
+      "cantidad": 3,
+      "precio_unitario": 21.5,
+      "costo_unitario": 17.2
+    },
+    {
+      "id_detalle_venta": 56,
+      "id_venta": 19,
+      "id_producto": 8,
+      "cantidad": 5,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 57,
+      "id_venta": 19,
+      "id_producto": 19,
+      "cantidad": 6,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 58,
+      "id_venta": 20,
+      "id_producto": 9,
+      "cantidad": 3,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 59,
+      "id_venta": 20,
+      "id_producto": 21,
+      "cantidad": 2,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 60,
+      "id_venta": 20,
+      "id_producto": 12,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 61,
+      "id_venta": 20,
+      "id_producto": 6,
+      "cantidad": 2,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 62,
+      "id_venta": 21,
+      "id_producto": 16,
+      "cantidad": 3,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 63,
+      "id_venta": 21,
+      "id_producto": 24,
+      "cantidad": 6,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 64,
+      "id_venta": 21,
+      "id_producto": 4,
+      "cantidad": 5,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 65,
+      "id_venta": 21,
+      "id_producto": 23,
+      "cantidad": 5,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 66,
+      "id_venta": 22,
+      "id_producto": 21,
+      "cantidad": 6,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 67,
+      "id_venta": 22,
+      "id_producto": 10,
+      "cantidad": 5,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 68,
+      "id_venta": 23,
+      "id_producto": 21,
+      "cantidad": 4,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 69,
+      "id_venta": 23,
+      "id_producto": 15,
+      "cantidad": 4,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 70,
+      "id_venta": 24,
+      "id_producto": 20,
+      "cantidad": 2,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 71,
+      "id_venta": 24,
+      "id_producto": 7,
+      "cantidad": 4,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 72,
+      "id_venta": 24,
+      "id_producto": 3,
+      "cantidad": 6,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 73,
+      "id_venta": 25,
+      "id_producto": 23,
+      "cantidad": 3,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 74,
+      "id_venta": 25,
+      "id_producto": 9,
+      "cantidad": 4,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 75,
+      "id_venta": 26,
+      "id_producto": 7,
+      "cantidad": 5,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 76,
+      "id_venta": 26,
+      "id_producto": 12,
+      "cantidad": 1,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 77,
+      "id_venta": 26,
+      "id_producto": 9,
+      "cantidad": 1,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 78,
+      "id_venta": 26,
+      "id_producto": 11,
+      "cantidad": 5,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 79,
+      "id_venta": 27,
+      "id_producto": 17,
+      "cantidad": 4,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 80,
+      "id_venta": 27,
+      "id_producto": 18,
+      "cantidad": 2,
+      "precio_unitario": 7.2,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 81,
+      "id_venta": 28,
+      "id_producto": 5,
+      "cantidad": 4,
+      "precio_unitario": 4.2,
+      "costo_unitario": 3.3
+    },
+    {
+      "id_detalle_venta": 82,
+      "id_venta": 28,
+      "id_producto": 19,
+      "cantidad": 3,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 83,
+      "id_venta": 28,
+      "id_producto": 13,
+      "cantidad": 5,
+      "precio_unitario": 3.5,
+      "costo_unitario": 2.3
+    },
+    {
+      "id_detalle_venta": 84,
+      "id_venta": 28,
+      "id_producto": 2,
+      "cantidad": 4,
+      "precio_unitario": 8.9,
+      "costo_unitario": 6.8
+    },
+    {
+      "id_detalle_venta": 85,
+      "id_venta": 29,
+      "id_producto": 19,
+      "cantidad": 4,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 86,
+      "id_venta": 29,
+      "id_producto": 8,
+      "cantidad": 2,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 87,
+      "id_venta": 29,
+      "id_producto": 4,
+      "cantidad": 3,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 88,
+      "id_venta": 29,
+      "id_producto": 5,
+      "cantidad": 1,
+      "precio_unitario": 4.2,
+      "costo_unitario": 3.3
+    },
+    {
+      "id_detalle_venta": 89,
+      "id_venta": 30,
+      "id_producto": 10,
+      "cantidad": 3,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 90,
+      "id_venta": 30,
+      "id_producto": 5,
+      "cantidad": 6,
+      "precio_unitario": 4.2,
+      "costo_unitario": 3.3
+    },
+    {
+      "id_detalle_venta": 91,
+      "id_venta": 31,
+      "id_producto": 10,
+      "cantidad": 4,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 92,
+      "id_venta": 31,
+      "id_producto": 8,
+      "cantidad": 3,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 93,
+      "id_venta": 31,
+      "id_producto": 11,
+      "cantidad": 5,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 94,
+      "id_venta": 32,
+      "id_producto": 24,
+      "cantidad": 2,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 95,
+      "id_venta": 32,
+      "id_producto": 7,
+      "cantidad": 2,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 96,
+      "id_venta": 32,
+      "id_producto": 10,
+      "cantidad": 5,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 97,
+      "id_venta": 32,
+      "id_producto": 4,
+      "cantidad": 6,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 98,
+      "id_venta": 33,
+      "id_producto": 24,
+      "cantidad": 1,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 99,
+      "id_venta": 33,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 100,
+      "id_venta": 34,
+      "id_producto": 19,
+      "cantidad": 5,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 101,
+      "id_venta": 34,
+      "id_producto": 23,
+      "cantidad": 3,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 102,
+      "id_venta": 35,
+      "id_producto": 12,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 103,
+      "id_venta": 35,
+      "id_producto": 9,
+      "cantidad": 4,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 104,
+      "id_venta": 35,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 105,
+      "id_venta": 36,
+      "id_producto": 7,
+      "cantidad": 2,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 106,
+      "id_venta": 36,
+      "id_producto": 17,
+      "cantidad": 6,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 107,
+      "id_venta": 37,
+      "id_producto": 17,
+      "cantidad": 2,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 108,
+      "id_venta": 37,
+      "id_producto": 2,
+      "cantidad": 1,
+      "precio_unitario": 8.9,
+      "costo_unitario": 6.8
+    },
+    {
+      "id_detalle_venta": 109,
+      "id_venta": 38,
+      "id_producto": 6,
+      "cantidad": 2,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 110,
+      "id_venta": 38,
+      "id_producto": 15,
+      "cantidad": 6,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 111,
+      "id_venta": 38,
+      "id_producto": 2,
+      "cantidad": 1,
+      "precio_unitario": 8.9,
+      "costo_unitario": 6.8
+    },
+    {
+      "id_detalle_venta": 112,
+      "id_venta": 39,
+      "id_producto": 14,
+      "cantidad": 3,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 113,
+      "id_venta": 39,
+      "id_producto": 19,
+      "cantidad": 5,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 114,
+      "id_venta": 39,
+      "id_producto": 3,
+      "cantidad": 2,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 115,
+      "id_venta": 39,
+      "id_producto": 16,
+      "cantidad": 4,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 116,
+      "id_venta": 40,
+      "id_producto": 11,
+      "cantidad": 2,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 117,
+      "id_venta": 40,
+      "id_producto": 14,
+      "cantidad": 2,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 118,
+      "id_venta": 41,
+      "id_producto": 3,
+      "cantidad": 3,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 119,
+      "id_venta": 41,
+      "id_producto": 19,
+      "cantidad": 2,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 120,
+      "id_venta": 41,
+      "id_producto": 21,
+      "cantidad": 1,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 121,
+      "id_venta": 41,
+      "id_producto": 12,
+      "cantidad": 2,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 122,
+      "id_venta": 42,
+      "id_producto": 15,
+      "cantidad": 3,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 123,
+      "id_venta": 42,
+      "id_producto": 11,
+      "cantidad": 3,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 124,
+      "id_venta": 43,
+      "id_producto": 15,
+      "cantidad": 1,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 125,
+      "id_venta": 43,
+      "id_producto": 17,
+      "cantidad": 1,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 126,
+      "id_venta": 43,
+      "id_producto": 3,
+      "cantidad": 2,
+      "precio_unitario": 5.5,
+      "costo_unitario": 3.8
+    },
+    {
+      "id_detalle_venta": 127,
+      "id_venta": 44,
+      "id_producto": 13,
+      "cantidad": 5,
+      "precio_unitario": 3.5,
+      "costo_unitario": 2.3
+    },
+    {
+      "id_detalle_venta": 128,
+      "id_venta": 44,
+      "id_producto": 4,
+      "cantidad": 3,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 129,
+      "id_venta": 45,
+      "id_producto": 6,
+      "cantidad": 2,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 130,
+      "id_venta": 45,
+      "id_producto": 15,
+      "cantidad": 2,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 131,
+      "id_venta": 45,
+      "id_producto": 4,
+      "cantidad": 1,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 132,
+      "id_venta": 46,
+      "id_producto": 21,
+      "cantidad": 3,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    },
+    {
+      "id_detalle_venta": 133,
+      "id_venta": 46,
+      "id_producto": 9,
+      "cantidad": 6,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 134,
+      "id_venta": 47,
+      "id_producto": 4,
+      "cantidad": 3,
+      "precio_unitario": 2.0,
+      "costo_unitario": 1.1
+    },
+    {
+      "id_detalle_venta": 135,
+      "id_venta": 47,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 136,
+      "id_venta": 48,
+      "id_producto": 5,
+      "cantidad": 6,
+      "precio_unitario": 4.2,
+      "costo_unitario": 3.3
+    },
+    {
+      "id_detalle_venta": 137,
+      "id_venta": 48,
+      "id_producto": 17,
+      "cantidad": 1,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 138,
+      "id_venta": 49,
+      "id_producto": 14,
+      "cantidad": 6,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 139,
+      "id_venta": 49,
+      "id_producto": 16,
+      "cantidad": 5,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 140,
+      "id_venta": 49,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 141,
+      "id_venta": 50,
+      "id_producto": 14,
+      "cantidad": 2,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 142,
+      "id_venta": 50,
+      "id_producto": 1,
+      "cantidad": 6,
+      "precio_unitario": 21.5,
+      "costo_unitario": 17.2
+    },
+    {
+      "id_detalle_venta": 143,
+      "id_venta": 50,
+      "id_producto": 8,
+      "cantidad": 4,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 144,
+      "id_venta": 51,
+      "id_producto": 10,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.9
+    },
+    {
+      "id_detalle_venta": 145,
+      "id_venta": 51,
+      "id_producto": 18,
+      "cantidad": 6,
+      "precio_unitario": 7.2,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 146,
+      "id_venta": 52,
+      "id_producto": 19,
+      "cantidad": 5,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 147,
+      "id_venta": 52,
+      "id_producto": 8,
+      "cantidad": 1,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 148,
+      "id_venta": 52,
+      "id_producto": 6,
+      "cantidad": 6,
+      "precio_unitario": 9.5,
+      "costo_unitario": 6.9
+    },
+    {
+      "id_detalle_venta": 149,
+      "id_venta": 52,
+      "id_producto": 20,
+      "cantidad": 6,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 150,
+      "id_venta": 53,
+      "id_producto": 17,
+      "cantidad": 5,
+      "precio_unitario": 4.8,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 151,
+      "id_venta": 53,
+      "id_producto": 18,
+      "cantidad": 6,
+      "precio_unitario": 7.2,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 152,
+      "id_venta": 53,
+      "id_producto": 12,
+      "cantidad": 6,
+      "precio_unitario": 5.2,
+      "costo_unitario": 3.7
+    },
+    {
+      "id_detalle_venta": 153,
+      "id_venta": 54,
+      "id_producto": 23,
+      "cantidad": 4,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 154,
+      "id_venta": 54,
+      "id_producto": 9,
+      "cantidad": 4,
+      "precio_unitario": 6.8,
+      "costo_unitario": 5.1
+    },
+    {
+      "id_detalle_venta": 155,
+      "id_venta": 54,
+      "id_producto": 11,
+      "cantidad": 3,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 156,
+      "id_venta": 55,
+      "id_producto": 15,
+      "cantidad": 1,
+      "precio_unitario": 8.2,
+      "costo_unitario": 6.4
+    },
+    {
+      "id_detalle_venta": 157,
+      "id_venta": 55,
+      "id_producto": 24,
+      "cantidad": 3,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 158,
+      "id_venta": 55,
+      "id_producto": 16,
+      "cantidad": 4,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 159,
+      "id_venta": 56,
+      "id_producto": 20,
+      "cantidad": 2,
+      "precio_unitario": 4.5,
+      "costo_unitario": 3.2
+    },
+    {
+      "id_detalle_venta": 160,
+      "id_venta": 56,
+      "id_producto": 23,
+      "cantidad": 2,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 161,
+      "id_venta": 56,
+      "id_producto": 22,
+      "cantidad": 4,
+      "precio_unitario": 6.9,
+      "costo_unitario": 5.0
+    },
+    {
+      "id_detalle_venta": 162,
+      "id_venta": 57,
+      "id_producto": 19,
+      "cantidad": 3,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 163,
+      "id_venta": 57,
+      "id_producto": 24,
+      "cantidad": 2,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 164,
+      "id_venta": 57,
+      "id_producto": 23,
+      "cantidad": 1,
+      "precio_unitario": 7.8,
+      "costo_unitario": 5.7
+    },
+    {
+      "id_detalle_venta": 165,
+      "id_venta": 57,
+      "id_producto": 1,
+      "cantidad": 4,
+      "precio_unitario": 21.5,
+      "costo_unitario": 17.2
+    },
+    {
+      "id_detalle_venta": 166,
+      "id_venta": 58,
+      "id_producto": 13,
+      "cantidad": 5,
+      "precio_unitario": 3.5,
+      "costo_unitario": 2.3
+    },
+    {
+      "id_detalle_venta": 167,
+      "id_venta": 58,
+      "id_producto": 7,
+      "cantidad": 6,
+      "precio_unitario": 4.6,
+      "costo_unitario": 3.5
+    },
+    {
+      "id_detalle_venta": 168,
+      "id_venta": 59,
+      "id_producto": 11,
+      "cantidad": 1,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 169,
+      "id_venta": 59,
+      "id_producto": 2,
+      "cantidad": 3,
+      "precio_unitario": 8.9,
+      "costo_unitario": 6.8
+    },
+    {
+      "id_detalle_venta": 170,
+      "id_venta": 59,
+      "id_producto": 24,
+      "cantidad": 3,
+      "precio_unitario": 14.9,
+      "costo_unitario": 11.2
+    },
+    {
+      "id_detalle_venta": 171,
+      "id_venta": 59,
+      "id_producto": 19,
+      "cantidad": 3,
+      "precio_unitario": 7.5,
+      "costo_unitario": 5.6
+    },
+    {
+      "id_detalle_venta": 172,
+      "id_venta": 60,
+      "id_producto": 11,
+      "cantidad": 2,
+      "precio_unitario": 8.5,
+      "costo_unitario": 6.2
+    },
+    {
+      "id_detalle_venta": 173,
+      "id_venta": 60,
+      "id_producto": 14,
+      "cantidad": 1,
+      "precio_unitario": 7.9,
+      "costo_unitario": 6.0
+    },
+    {
+      "id_detalle_venta": 174,
+      "id_venta": 60,
+      "id_producto": 8,
+      "cantidad": 6,
+      "precio_unitario": 3.4,
+      "costo_unitario": 2.4
+    },
+    {
+      "id_detalle_venta": 175,
+      "id_venta": 60,
+      "id_producto": 21,
+      "cantidad": 1,
+      "precio_unitario": 6.5,
+      "costo_unitario": 4.6
+    }
+  ],
+  "comprobantes": [
+    {
+      "id_comprobante": 1,
+      "id_venta": 1,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000001",
+      "fecha_emision": "2026-01-04 11:42:00",
+      "subtotal": 23.05,
+      "igv": 4.15,
+      "total": 27.2,
+      "estado": "EMITIDA",
+      "codigo_hash": "0A9671BE37B9E8B1DC64430704B45008"
+    },
+    {
+      "id_comprobante": 2,
+      "id_venta": 2,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000002",
+      "fecha_emision": "2026-01-09 19:42:00",
+      "subtotal": 60.59,
+      "igv": 10.91,
+      "total": 71.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "23AAD44292FEC2659E9304893C0D3B5E"
+    },
+    {
+      "id_comprobante": 3,
+      "id_venta": 3,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000003",
+      "fecha_emision": "2026-01-15 09:25:00",
+      "subtotal": 102.2,
+      "igv": 18.4,
+      "total": 120.6,
+      "estado": "EMITIDA",
+      "codigo_hash": "F5FBC560DF0A41761546623952C8D0D0"
+    },
+    {
+      "id_comprobante": 4,
+      "id_venta": 4,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000004",
+      "fecha_emision": "2026-01-21 20:55:00",
+      "subtotal": 25.0,
+      "igv": 4.5,
+      "total": 29.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "6053EBA51F14B13D8629B1B1E9AC8EF0"
+    },
+    {
+      "id_comprobante": 5,
+      "id_venta": 5,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000001",
+      "fecha_emision": "2026-01-27 12:34:00",
+      "subtotal": 34.83,
+      "igv": 6.27,
+      "total": 41.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "AC685C26E7068155531DD410E692EBD0"
+    },
+    {
+      "id_comprobante": 6,
+      "id_venta": 6,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000005",
+      "fecha_emision": "2026-02-04 10:25:00",
+      "subtotal": 39.83,
+      "igv": 7.17,
+      "total": 47.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "ACCD322CF0312F8B5F2F2C33BF981AA2"
+    },
+    {
+      "id_comprobante": 7,
+      "id_venta": 7,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000006",
+      "fecha_emision": "2026-02-09 19:50:00",
+      "subtotal": 85.08,
+      "igv": 15.32,
+      "total": 100.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "2BCCC7A42CBCFE6E0E247E30AF344665"
+    },
+    {
+      "id_comprobante": 8,
+      "id_venta": 8,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000007",
+      "fecha_emision": "2026-02-15 12:18:00",
+      "subtotal": 107.63,
+      "igv": 19.37,
+      "total": 127.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "2F029DA4968F8B08D38F52CEA9BCB8DD"
+    },
+    {
+      "id_comprobante": 9,
+      "id_venta": 9,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000008",
+      "fecha_emision": "2026-02-21 18:34:00",
+      "subtotal": 47.71,
+      "igv": 8.59,
+      "total": 56.3,
+      "estado": "EMITIDA",
+      "codigo_hash": "267D40DB180C538ACE24761AF3D070C5"
+    },
+    {
+      "id_comprobante": 10,
+      "id_venta": 10,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000002",
+      "fecha_emision": "2026-02-27 12:05:00",
+      "subtotal": 51.19,
+      "igv": 9.21,
+      "total": 60.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "10E9433527B4384AFA0EFA1FEE5334A7"
+    },
+    {
+      "id_comprobante": 11,
+      "id_venta": 11,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000009",
+      "fecha_emision": "2026-03-04 12:25:00",
+      "subtotal": 21.02,
+      "igv": 3.78,
+      "total": 24.8,
+      "estado": "EMITIDA",
+      "codigo_hash": "DA0E35C0F90FAF915FA636F705E027FC"
+    },
+    {
+      "id_comprobante": 12,
+      "id_venta": 12,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000010",
+      "fecha_emision": "2026-03-09 21:34:00",
+      "subtotal": 30.08,
+      "igv": 5.42,
+      "total": 35.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "E19CFB4C834A1F3E98D098303218974A"
+    },
+    {
+      "id_comprobante": 13,
+      "id_venta": 13,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000011",
+      "fecha_emision": "2026-03-15 10:50:00",
+      "subtotal": 52.12,
+      "igv": 9.38,
+      "total": 61.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "78C571A4D57C4485E5AC5905486A05AF"
+    },
+    {
+      "id_comprobante": 14,
+      "id_venta": 14,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000012",
+      "fecha_emision": "2026-03-21 21:50:00",
+      "subtotal": 72.12,
+      "igv": 12.98,
+      "total": 85.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "3EBB8FE7F32DCDB290CDD31D5FC5BB6C"
+    },
+    {
+      "id_comprobante": 15,
+      "id_venta": 15,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000003",
+      "fecha_emision": "2026-03-27 12:42:00",
+      "subtotal": 12.37,
+      "igv": 2.23,
+      "total": 14.6,
+      "estado": "EMITIDA",
+      "codigo_hash": "AE7BA8CEA72B1C4ADE344C0055E2AE91"
+    },
+    {
+      "id_comprobante": 16,
+      "id_venta": 16,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000013",
+      "fecha_emision": "2026-04-04 08:05:00",
+      "subtotal": 203.81,
+      "igv": 36.69,
+      "total": 240.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "FBF7DA3B4F6C2F0AE5DAB7F795882B29"
+    },
+    {
+      "id_comprobante": 17,
+      "id_venta": 17,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000014",
+      "fecha_emision": "2026-04-09 21:25:00",
+      "subtotal": 28.31,
+      "igv": 5.09,
+      "total": 33.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "68C2429483DD1C91B74F071A119A633E"
+    },
+    {
+      "id_comprobante": 18,
+      "id_venta": 18,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000015",
+      "fecha_emision": "2026-04-15 09:42:00",
+      "subtotal": 88.98,
+      "igv": 16.02,
+      "total": 105.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "5BEF8A0137578EE2933BBE06B19ABA83"
+    },
+    {
+      "id_comprobante": 19,
+      "id_venta": 19,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000016",
+      "fecha_emision": "2026-04-21 20:55:00",
+      "subtotal": 107.2,
+      "igv": 19.3,
+      "total": 126.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "1E75F6D16B07B6AAA6090595EFCE540C"
+    },
+    {
+      "id_comprobante": 20,
+      "id_venta": 20,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000004",
+      "fecha_emision": "2026-04-27 11:25:00",
+      "subtotal": 70.85,
+      "igv": 12.75,
+      "total": 83.6,
+      "estado": "EMITIDA",
+      "codigo_hash": "A30AAE7BB9CB82144CF58597182C34FB"
+    },
+    {
+      "id_comprobante": 21,
+      "id_venta": 21,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000017",
+      "fecha_emision": "2026-05-04 11:55:00",
+      "subtotal": 136.36,
+      "igv": 24.54,
+      "total": 160.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "7FAA920A06F8423E37DBF55B3D9AC961"
+    },
+    {
+      "id_comprobante": 22,
+      "id_venta": 22,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000018",
+      "fecha_emision": "2026-05-09 18:18:00",
+      "subtotal": 55.08,
+      "igv": 9.92,
+      "total": 65.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "60BB879BBEB6657FEE1F57416EA2F5F5"
+    },
+    {
+      "id_comprobante": 23,
+      "id_venta": 23,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000019",
+      "fecha_emision": "2026-05-15 08:18:00",
+      "subtotal": 49.83,
+      "igv": 8.97,
+      "total": 58.8,
+      "estado": "EMITIDA",
+      "codigo_hash": "B2C03A23D274E473AA3DB5186834C352"
+    },
+    {
+      "id_comprobante": 24,
+      "id_venta": 24,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000020",
+      "fecha_emision": "2026-05-21 18:42:00",
+      "subtotal": 51.19,
+      "igv": 9.21,
+      "total": 60.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "483466AC0B8D9344628405C1AFDA173A"
+    },
+    {
+      "id_comprobante": 25,
+      "id_venta": 25,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000005",
+      "fecha_emision": "2026-05-27 12:42:00",
+      "subtotal": 42.88,
+      "igv": 7.72,
+      "total": 50.6,
+      "estado": "EMITIDA",
+      "codigo_hash": "9D05D26A01B48AE3E5E56A1071E50AC7"
+    },
+    {
+      "id_comprobante": 26,
+      "id_venta": 26,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000021",
+      "fecha_emision": "2026-06-04 08:18:00",
+      "subtotal": 65.68,
+      "igv": 11.82,
+      "total": 77.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "509B76F78E6B568F792A0F6C8A2332AA"
+    },
+    {
+      "id_comprobante": 27,
+      "id_venta": 27,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000022",
+      "fecha_emision": "2026-06-09 21:05:00",
+      "subtotal": 28.47,
+      "igv": 5.13,
+      "total": 33.6,
+      "estado": "EMITIDA",
+      "codigo_hash": "DA1D382D29D8DE85C02D518338A6B6E1"
+    },
+    {
+      "id_comprobante": 28,
+      "id_venta": 28,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000023",
+      "fecha_emision": "2026-06-15 08:12:00",
+      "subtotal": 78.31,
+      "igv": 14.09,
+      "total": 92.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "D0DA847CD752D2188603E684FBF1C448"
+    },
+    {
+      "id_comprobante": 29,
+      "id_venta": 29,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000024",
+      "fecha_emision": "2026-06-21 17:55:00",
+      "subtotal": 39.83,
+      "igv": 7.17,
+      "total": 47.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "660D52B3615B36D5754CDD3E88C03628"
+    },
+    {
+      "id_comprobante": 30,
+      "id_venta": 30,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000006",
+      "fecha_emision": "2026-06-27 09:25:00",
+      "subtotal": 34.58,
+      "igv": 6.22,
+      "total": 40.8,
+      "estado": "EMITIDA",
+      "codigo_hash": "EB04CBAA876B5A6032D86158EE035D29"
+    },
+    {
+      "id_comprobante": 31,
+      "id_venta": 31,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000025",
+      "fecha_emision": "2026-07-04 08:55:00",
+      "subtotal": 62.29,
+      "igv": 11.21,
+      "total": 73.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "CF4A56859ED45033B142100385EE822B"
+    },
+    {
+      "id_comprobante": 32,
+      "id_venta": 32,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000026",
+      "fecha_emision": "2026-07-09 21:25:00",
+      "subtotal": 65.25,
+      "igv": 11.75,
+      "total": 77.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "43C3D7001FF51671AD577DEA216D69D1"
+    },
+    {
+      "id_comprobante": 33,
+      "id_venta": 33,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000027",
+      "fecha_emision": "2026-07-15 10:55:00",
+      "subtotal": 60.93,
+      "igv": 10.97,
+      "total": 71.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "4730D40027693678D92A533149486C1F"
+    },
+    {
+      "id_comprobante": 34,
+      "id_venta": 34,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000028",
+      "fecha_emision": "2026-07-21 17:18:00",
+      "subtotal": 51.61,
+      "igv": 9.29,
+      "total": 60.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "0A06585436EDD9F7B1EE193C31F7A01D"
+    },
+    {
+      "id_comprobante": 35,
+      "id_venta": 35,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000007",
+      "fecha_emision": "2026-07-27 11:50:00",
+      "subtotal": 97.8,
+      "igv": 17.6,
+      "total": 115.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "C2E2195345D12C4351BECB281BA269C0"
+    },
+    {
+      "id_comprobante": 36,
+      "id_venta": 36,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000029",
+      "fecha_emision": "2026-08-04 10:50:00",
+      "subtotal": 32.2,
+      "igv": 5.8,
+      "total": 38.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "E1909500D8DF15E16970C00D7B8BDFB9"
+    },
+    {
+      "id_comprobante": 37,
+      "id_venta": 37,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000030",
+      "fecha_emision": "2026-08-09 18:55:00",
+      "subtotal": 15.68,
+      "igv": 2.82,
+      "total": 18.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "30C5E26952B372137B45F29A948754CF"
+    },
+    {
+      "id_comprobante": 38,
+      "id_venta": 38,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000031",
+      "fecha_emision": "2026-08-15 08:42:00",
+      "subtotal": 65.34,
+      "igv": 11.76,
+      "total": 77.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "91EC33B1E9A977154F0CF4008E3C3BA3"
+    },
+    {
+      "id_comprobante": 39,
+      "id_venta": 39,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000032",
+      "fecha_emision": "2026-08-21 18:05:00",
+      "subtotal": 86.61,
+      "igv": 15.59,
+      "total": 102.2,
+      "estado": "EMITIDA",
+      "codigo_hash": "6925497B5184A7018DC37EF0EA885317"
+    },
+    {
+      "id_comprobante": 40,
+      "id_venta": 40,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000008",
+      "fecha_emision": "2026-08-27 10:42:00",
+      "subtotal": 27.8,
+      "igv": 5.0,
+      "total": 32.8,
+      "estado": "EMITIDA",
+      "codigo_hash": "61B2BB66E5DBC6A5DBED261FFE2B6451"
+    },
+    {
+      "id_comprobante": 41,
+      "id_venta": 41,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000033",
+      "fecha_emision": "2026-09-04 11:05:00",
+      "subtotal": 41.02,
+      "igv": 7.38,
+      "total": 48.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "5FDFB07C90585D7AE7012614899F5FFD"
+    },
+    {
+      "id_comprobante": 42,
+      "id_venta": 42,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000034",
+      "fecha_emision": "2026-09-09 20:25:00",
+      "subtotal": 42.46,
+      "igv": 7.64,
+      "total": 50.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "21E732AFAE13583B5076A4C857B69041"
+    },
+    {
+      "id_comprobante": 43,
+      "id_venta": 43,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000035",
+      "fecha_emision": "2026-09-15 09:42:00",
+      "subtotal": 20.34,
+      "igv": 3.66,
+      "total": 24.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "95674E4C9916B85E8A764A1BAFAB7C1C"
+    },
+    {
+      "id_comprobante": 44,
+      "id_venta": 44,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000036",
+      "fecha_emision": "2026-09-21 21:55:00",
+      "subtotal": 19.92,
+      "igv": 3.58,
+      "total": 23.5,
+      "estado": "EMITIDA",
+      "codigo_hash": "6826FFC8E5EB15282D8A8AEBCEE75982"
+    },
+    {
+      "id_comprobante": 45,
+      "id_venta": 45,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000009",
+      "fecha_emision": "2026-09-27 12:18:00",
+      "subtotal": 31.69,
+      "igv": 5.71,
+      "total": 37.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "5428436CC939F054C0C4C362FAF981EC"
+    },
+    {
+      "id_comprobante": 46,
+      "id_venta": 46,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000037",
+      "fecha_emision": "2026-10-04 10:34:00",
+      "subtotal": 51.1,
+      "igv": 9.2,
+      "total": 60.3,
+      "estado": "EMITIDA",
+      "codigo_hash": "08D7B999A1294BBFC5F7A36FECE1322B"
+    },
+    {
+      "id_comprobante": 47,
+      "id_venta": 47,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000038",
+      "fecha_emision": "2026-10-09 18:55:00",
+      "subtotal": 53.39,
+      "igv": 9.61,
+      "total": 63.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "2D6F71FF54C20871DCA31BA4B901456B"
+    },
+    {
+      "id_comprobante": 48,
+      "id_venta": 48,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000039",
+      "fecha_emision": "2026-10-15 09:12:00",
+      "subtotal": 25.42,
+      "igv": 4.58,
+      "total": 30.0,
+      "estado": "EMITIDA",
+      "codigo_hash": "381A9B3FAFCA08AB2A0C73EC8035F17F"
+    },
+    {
+      "id_comprobante": 49,
+      "id_venta": 49,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000040",
+      "fecha_emision": "2026-10-21 17:50:00",
+      "subtotal": 120.25,
+      "igv": 21.65,
+      "total": 141.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "E5CEA0600CD3006F4B3CB299056287A3"
+    },
+    {
+      "id_comprobante": 50,
+      "id_venta": 50,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000010",
+      "fecha_emision": "2026-10-27 08:42:00",
+      "subtotal": 134.24,
+      "igv": 24.16,
+      "total": 158.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "8052736921F430014D5DECDC5CC8CAD9"
+    },
+    {
+      "id_comprobante": 51,
+      "id_venta": 51,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000041",
+      "fecha_emision": "2026-11-04 08:42:00",
+      "subtotal": 63.05,
+      "igv": 11.35,
+      "total": 74.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "D0C1D77F27655BE6B1E8AD55EEBC659E"
+    },
+    {
+      "id_comprobante": 52,
+      "id_venta": 52,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000042",
+      "fecha_emision": "2026-11-09 17:05:00",
+      "subtotal": 105.85,
+      "igv": 19.05,
+      "total": 124.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "F18849E4F3709A0214EB12589691297E"
+    },
+    {
+      "id_comprobante": 53,
+      "id_venta": 53,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000043",
+      "fecha_emision": "2026-11-15 09:42:00",
+      "subtotal": 83.39,
+      "igv": 15.01,
+      "total": 98.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "BE0C8F51851855510338C6CE789DFCE6"
+    },
+    {
+      "id_comprobante": 54,
+      "id_venta": 54,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000044",
+      "fecha_emision": "2026-11-21 20:12:00",
+      "subtotal": 71.1,
+      "igv": 12.8,
+      "total": 83.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "3BFE11820E42E4C910639558693D7B2F"
+    },
+    {
+      "id_comprobante": 55,
+      "id_venta": 55,
+      "id_cliente": 10,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000011",
+      "fecha_emision": "2026-11-27 10:05:00",
+      "subtotal": 70.25,
+      "igv": 12.65,
+      "total": 82.9,
+      "estado": "EMITIDA",
+      "codigo_hash": "932299C4E0AA68FF9666AB3FFD2715BB"
+    },
+    {
+      "id_comprobante": 56,
+      "id_venta": 56,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000045",
+      "fecha_emision": "2026-12-02 12:55:00",
+      "subtotal": 44.24,
+      "igv": 7.96,
+      "total": 52.2,
+      "estado": "EMITIDA",
+      "codigo_hash": "7E64DC19292F4A4DD4179D487FBE058B"
+    },
+    {
+      "id_comprobante": 57,
+      "id_venta": 57,
+      "id_cliente": 5,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000046",
+      "fecha_emision": "2026-12-05 18:25:00",
+      "subtotal": 123.81,
+      "igv": 22.29,
+      "total": 146.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "B2523BB65DE4AA1AF85DFFFB45CF0F13"
+    },
+    {
+      "id_comprobante": 58,
+      "id_venta": 58,
+      "id_cliente": 1,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000047",
+      "fecha_emision": "2026-12-07 08:05:00",
+      "subtotal": 38.22,
+      "igv": 6.88,
+      "total": 45.1,
+      "estado": "EMITIDA",
+      "codigo_hash": "5261A06499E182B86DE89200859F72A8"
+    },
+    {
+      "id_comprobante": 59,
+      "id_venta": 59,
+      "id_cliente": 4,
+      "tipo_comprobante": "BOLETA",
+      "serie": "B001",
+      "correlativo": "000048",
+      "fecha_emision": "2026-12-09 17:42:00",
+      "subtotal": 86.78,
+      "igv": 15.62,
+      "total": 102.4,
+      "estado": "EMITIDA",
+      "codigo_hash": "4A03D284A9B9D143C6AC1BA074CAA31A"
+    },
+    {
+      "id_comprobante": 60,
+      "id_venta": 60,
+      "id_cliente": 7,
+      "tipo_comprobante": "FACTURA",
+      "serie": "F001",
+      "correlativo": "000012",
+      "fecha_emision": "2026-12-11 09:50:00",
+      "subtotal": 43.9,
+      "igv": 7.9,
+      "total": 51.8,
+      "estado": "EMITIDA",
+      "codigo_hash": "B0CE9625FFD41AA47586923B5FFA91E2"
+    }
+  ],
+  "movimientos_inventario": [
+    {
+      "id_movimiento": 1,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 48,
+      "stock_actual": 48,
+      "referencia": "OC-2026-INIT-01",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 2,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 52,
+      "stock_actual": 52,
+      "referencia": "OC-2026-INIT-02",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 3,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 60,
+      "stock_actual": 60,
+      "referencia": "OC-2026-INIT-03",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 4,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 69,
+      "stock_actual": 69,
+      "referencia": "OC-2026-INIT-04",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 5,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 54,
+      "stock_actual": 54,
+      "referencia": "OC-2026-INIT-05",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 6,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 46,
+      "stock_actual": 46,
+      "referencia": "OC-2026-INIT-06",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 7,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 65,
+      "stock_actual": 65,
+      "referencia": "OC-2026-INIT-07",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 8,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 60,
+      "stock_actual": 60,
+      "referencia": "OC-2026-INIT-08",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 9,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 53,
+      "stock_actual": 53,
+      "referencia": "OC-2026-INIT-09",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 10,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 43,
+      "stock_actual": 43,
+      "referencia": "OC-2026-INIT-10",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 11,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 66,
+      "stock_actual": 66,
+      "referencia": "OC-2026-INIT-11",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 12,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 57,
+      "stock_actual": 57,
+      "referencia": "OC-2026-INIT-12",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 13,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 62,
+      "stock_actual": 62,
+      "referencia": "OC-2026-INIT-13",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 14,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 47,
+      "stock_actual": 47,
+      "referencia": "OC-2026-INIT-14",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 15,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 44,
+      "stock_actual": 44,
+      "referencia": "OC-2026-INIT-15",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 16,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 47,
+      "stock_actual": 47,
+      "referencia": "OC-2026-INIT-16",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 17,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 53,
+      "stock_actual": 53,
+      "referencia": "OC-2026-INIT-17",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 18,
+      "id_producto": 18,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 48,
+      "stock_actual": 48,
+      "referencia": "OC-2026-INIT-18",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 19,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 44,
+      "stock_actual": 44,
+      "referencia": "OC-2026-INIT-19",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 20,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 76,
+      "stock_actual": 76,
+      "referencia": "OC-2026-INIT-20",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 21,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 58,
+      "stock_actual": 58,
+      "referencia": "OC-2026-INIT-21",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 22,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 58,
+      "stock_actual": 58,
+      "referencia": "OC-2026-INIT-22",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 23,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 52,
+      "stock_actual": 52,
+      "referencia": "OC-2026-INIT-23",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 24,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-01-02 08:00:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 37,
+      "stock_actual": 37,
+      "referencia": "OC-2026-INIT-24",
+      "observacion": "Stock inicial de apertura anual"
+    },
+    {
+      "id_movimiento": 25,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-01-04 11:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 57,
+      "referencia": "B001-000001",
+      "observacion": "Salida automatica por venta #1"
+    },
+    {
+      "id_movimiento": 26,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-01-04 11:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 55,
+      "referencia": "B001-000001",
+      "observacion": "Salida automatica por venta #1"
+    },
+    {
+      "id_movimiento": 27,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-01-09 19:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 49,
+      "referencia": "B001-000002",
+      "observacion": "Salida automatica por venta #2"
+    },
+    {
+      "id_movimiento": 28,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-01-09 19:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 51,
+      "referencia": "B001-000002",
+      "observacion": "Salida automatica por venta #2"
+    },
+    {
+      "id_movimiento": 29,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-01-09 19:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 51,
+      "referencia": "B001-000002",
+      "observacion": "Salida automatica por venta #2"
+    },
+    {
+      "id_movimiento": 30,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-01-15 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 72,
+      "referencia": "B001-000003",
+      "observacion": "Salida automatica por venta #3"
+    },
+    {
+      "id_movimiento": 31,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-01-15 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 40,
+      "referencia": "B001-000003",
+      "observacion": "Salida automatica por venta #3"
+    },
+    {
+      "id_movimiento": 32,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-01-15 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 40,
+      "referencia": "B001-000003",
+      "observacion": "Salida automatica por venta #3"
+    },
+    {
+      "id_movimiento": 33,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-01-15 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 43,
+      "referencia": "B001-000003",
+      "observacion": "Salida automatica por venta #3"
+    },
+    {
+      "id_movimiento": 34,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-01-21 20:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 56,
+      "referencia": "B001-000004",
+      "observacion": "Salida automatica por venta #4"
+    },
+    {
+      "id_movimiento": 35,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-01-21 20:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 65,
+      "referencia": "B001-000004",
+      "observacion": "Salida automatica por venta #4"
+    },
+    {
+      "id_movimiento": 36,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-01-27 12:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 57,
+      "referencia": "F001-000001",
+      "observacion": "Salida automatica por venta #5"
+    },
+    {
+      "id_movimiento": 37,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-01-27 12:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 49,
+      "referencia": "F001-000001",
+      "observacion": "Salida automatica por venta #5"
+    },
+    {
+      "id_movimiento": 38,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-01-27 12:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 42,
+      "referencia": "F001-000001",
+      "observacion": "Salida automatica por venta #5"
+    },
+    {
+      "id_movimiento": 39,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-02-04 10:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 52,
+      "referencia": "B001-000005",
+      "observacion": "Salida automatica por venta #6"
+    },
+    {
+      "id_movimiento": 40,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-02-04 10:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 40,
+      "referencia": "B001-000005",
+      "observacion": "Salida automatica por venta #6"
+    },
+    {
+      "id_movimiento": 41,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-02-09 19:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 61,
+      "referencia": "B001-000006",
+      "observacion": "Salida automatica por venta #7"
+    },
+    {
+      "id_movimiento": 42,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-02-09 19:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 45,
+      "referencia": "B001-000006",
+      "observacion": "Salida automatica por venta #7"
+    },
+    {
+      "id_movimiento": 43,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-02-09 19:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 51,
+      "referencia": "B001-000006",
+      "observacion": "Salida automatica por venta #7"
+    },
+    {
+      "id_movimiento": 44,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-02-09 19:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 60,
+      "referencia": "B001-000006",
+      "observacion": "Salida automatica por venta #7"
+    },
+    {
+      "id_movimiento": 45,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-02-15 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 54,
+      "referencia": "B001-000007",
+      "observacion": "Salida automatica por venta #8"
+    },
+    {
+      "id_movimiento": 46,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-02-15 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 34,
+      "referencia": "B001-000007",
+      "observacion": "Salida automatica por venta #8"
+    },
+    {
+      "id_movimiento": 47,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-02-15 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 56,
+      "referencia": "B001-000007",
+      "observacion": "Salida automatica por venta #8"
+    },
+    {
+      "id_movimiento": 48,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-02-15 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 45,
+      "referencia": "B001-000007",
+      "observacion": "Salida automatica por venta #8"
+    },
+    {
+      "id_movimiento": 49,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-02-21 18:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 33,
+      "referencia": "B001-000008",
+      "observacion": "Salida automatica por venta #9"
+    },
+    {
+      "id_movimiento": 50,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-02-21 18:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 45,
+      "referencia": "B001-000008",
+      "observacion": "Salida automatica por venta #9"
+    },
+    {
+      "id_movimiento": 51,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-02-27 12:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 47,
+      "referencia": "F001-000002",
+      "observacion": "Salida automatica por venta #10"
+    },
+    {
+      "id_movimiento": 52,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-02-27 12:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 41,
+      "referencia": "F001-000002",
+      "observacion": "Salida automatica por venta #10"
+    },
+    {
+      "id_movimiento": 53,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-03-04 12:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 48,
+      "referencia": "B001-000009",
+      "observacion": "Salida automatica por venta #11"
+    },
+    {
+      "id_movimiento": 54,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-03-04 12:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 59,
+      "referencia": "B001-000009",
+      "observacion": "Salida automatica por venta #11"
+    },
+    {
+      "id_movimiento": 55,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-03-09 21:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 69,
+      "referencia": "B001-000010",
+      "observacion": "Salida automatica por venta #12"
+    },
+    {
+      "id_movimiento": 56,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-03-09 21:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 52,
+      "referencia": "B001-000010",
+      "observacion": "Salida automatica por venta #12"
+    },
+    {
+      "id_movimiento": 57,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-03-15 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 48,
+      "referencia": "B001-000011",
+      "observacion": "Salida automatica por venta #13"
+    },
+    {
+      "id_movimiento": 58,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-03-15 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 47,
+      "referencia": "B001-000011",
+      "observacion": "Salida automatica por venta #13"
+    },
+    {
+      "id_movimiento": 59,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-03-15 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 34,
+      "referencia": "B001-000011",
+      "observacion": "Salida automatica por venta #13"
+    },
+    {
+      "id_movimiento": 60,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-03-15 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 44,
+      "referencia": "B001-000011",
+      "observacion": "Salida automatica por venta #13"
+    },
+    {
+      "id_movimiento": 61,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-03-21 21:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 42,
+      "referencia": "B001-000012",
+      "observacion": "Salida automatica por venta #14"
+    },
+    {
+      "id_movimiento": 62,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-03-21 21:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 30,
+      "referencia": "B001-000012",
+      "observacion": "Salida automatica por venta #14"
+    },
+    {
+      "id_movimiento": 63,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-03-21 21:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 51,
+      "referencia": "B001-000012",
+      "observacion": "Salida automatica por venta #14"
+    },
+    {
+      "id_movimiento": 64,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-03-21 21:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 46,
+      "referencia": "B001-000012",
+      "observacion": "Salida automatica por venta #14"
+    },
+    {
+      "id_movimiento": 65,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-03-27 12:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 68,
+      "referencia": "F001-000003",
+      "observacion": "Salida automatica por venta #15"
+    },
+    {
+      "id_movimiento": 66,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-03-27 12:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 58,
+      "referencia": "F001-000003",
+      "observacion": "Salida automatica por venta #15"
+    },
+    {
+      "id_movimiento": 67,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-03-27 12:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 51,
+      "referencia": "F001-000003",
+      "observacion": "Salida automatica por venta #15"
+    },
+    {
+      "id_movimiento": 68,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-04-04 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 27,
+      "referencia": "B001-000013",
+      "observacion": "Salida automatica por venta #16"
+    },
+    {
+      "id_movimiento": 69,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-04-04 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 58,
+      "referencia": "B001-000013",
+      "observacion": "Salida automatica por venta #16"
+    },
+    {
+      "id_movimiento": 70,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-04-04 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 43,
+      "referencia": "B001-000013",
+      "observacion": "Salida automatica por venta #16"
+    },
+    {
+      "id_movimiento": 71,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-04-04 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 42,
+      "referencia": "B001-000013",
+      "observacion": "Salida automatica por venta #16"
+    },
+    {
+      "id_movimiento": 72,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-04-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 38,
+      "referencia": "B001-000014",
+      "observacion": "Salida automatica por venta #17"
+    },
+    {
+      "id_movimiento": 73,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-04-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 43,
+      "referencia": "B001-000014",
+      "observacion": "Salida automatica por venta #17"
+    },
+    {
+      "id_movimiento": 74,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-04-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 48,
+      "referencia": "B001-000014",
+      "observacion": "Salida automatica por venta #17"
+    },
+    {
+      "id_movimiento": 75,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-04-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 62,
+      "referencia": "B001-000015",
+      "observacion": "Salida automatica por venta #18"
+    },
+    {
+      "id_movimiento": 76,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-04-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 49,
+      "referencia": "B001-000015",
+      "observacion": "Salida automatica por venta #18"
+    },
+    {
+      "id_movimiento": 77,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-04-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 32,
+      "referencia": "B001-000015",
+      "observacion": "Salida automatica por venta #18"
+    },
+    {
+      "id_movimiento": 78,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-04-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 63,
+      "referencia": "B001-000015",
+      "observacion": "Salida automatica por venta #18"
+    },
+    {
+      "id_movimiento": 79,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-04-21 20:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 39,
+      "referencia": "B001-000016",
+      "observacion": "Salida automatica por venta #19"
+    },
+    {
+      "id_movimiento": 80,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-04-21 20:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 43,
+      "referencia": "B001-000016",
+      "observacion": "Salida automatica por venta #19"
+    },
+    {
+      "id_movimiento": 81,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-04-21 20:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 26,
+      "referencia": "B001-000016",
+      "observacion": "Salida automatica por venta #19"
+    },
+    {
+      "id_movimiento": 82,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-04-27 11:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 40,
+      "referencia": "F001-000004",
+      "observacion": "Salida automatica por venta #20"
+    },
+    {
+      "id_movimiento": 83,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-04-27 11:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 52,
+      "referencia": "F001-000004",
+      "observacion": "Salida automatica por venta #20"
+    },
+    {
+      "id_movimiento": 84,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-04-27 11:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 42,
+      "referencia": "F001-000004",
+      "observacion": "Salida automatica por venta #20"
+    },
+    {
+      "id_movimiento": 85,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-04-27 11:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 38,
+      "referencia": "F001-000004",
+      "observacion": "Salida automatica por venta #20"
+    },
+    {
+      "id_movimiento": 86,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-05-04 11:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 39,
+      "referencia": "B001-000017",
+      "observacion": "Salida automatica por venta #21"
+    },
+    {
+      "id_movimiento": 87,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-05-04 11:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 21,
+      "referencia": "B001-000017",
+      "observacion": "Salida automatica por venta #21"
+    },
+    {
+      "id_movimiento": 88,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-05-04 11:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 57,
+      "referencia": "B001-000017",
+      "observacion": "Salida automatica por venta #21"
+    },
+    {
+      "id_movimiento": 89,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-05-04 11:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 42,
+      "referencia": "B001-000017",
+      "observacion": "Salida automatica por venta #21"
+    },
+    {
+      "id_movimiento": 90,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-05-09 18:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 46,
+      "referencia": "B001-000018",
+      "observacion": "Salida automatica por venta #22"
+    },
+    {
+      "id_movimiento": 91,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-05-09 18:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 25,
+      "referencia": "B001-000018",
+      "observacion": "Salida automatica por venta #22"
+    },
+    {
+      "id_movimiento": 92,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-05-15 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 42,
+      "referencia": "B001-000019",
+      "observacion": "Salida automatica por venta #23"
+    },
+    {
+      "id_movimiento": 93,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-05-15 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 39,
+      "referencia": "B001-000019",
+      "observacion": "Salida automatica por venta #23"
+    },
+    {
+      "id_movimiento": 94,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-05-21 18:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 61,
+      "referencia": "B001-000020",
+      "observacion": "Salida automatica por venta #24"
+    },
+    {
+      "id_movimiento": 95,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-05-21 18:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 54,
+      "referencia": "B001-000020",
+      "observacion": "Salida automatica por venta #24"
+    },
+    {
+      "id_movimiento": 96,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-05-21 18:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 40,
+      "referencia": "B001-000020",
+      "observacion": "Salida automatica por venta #24"
+    },
+    {
+      "id_movimiento": 97,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-05-27 12:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 39,
+      "referencia": "F001-000005",
+      "observacion": "Salida automatica por venta #25"
+    },
+    {
+      "id_movimiento": 98,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-05-27 12:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 36,
+      "referencia": "F001-000005",
+      "observacion": "Salida automatica por venta #25"
+    },
+    {
+      "id_movimiento": 99,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-06-04 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 49,
+      "referencia": "B001-000021",
+      "observacion": "Salida automatica por venta #26"
+    },
+    {
+      "id_movimiento": 100,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-06-04 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 41,
+      "referencia": "B001-000021",
+      "observacion": "Salida automatica por venta #26"
+    },
+    {
+      "id_movimiento": 101,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-06-04 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 35,
+      "referencia": "B001-000021",
+      "observacion": "Salida automatica por venta #26"
+    },
+    {
+      "id_movimiento": 102,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-06-04 08:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 53,
+      "referencia": "B001-000021",
+      "observacion": "Salida automatica por venta #26"
+    },
+    {
+      "id_movimiento": 103,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-06-09 21:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 43,
+      "referencia": "B001-000022",
+      "observacion": "Salida automatica por venta #27"
+    },
+    {
+      "id_movimiento": 104,
+      "id_producto": 18,
+      "fecha_movimiento": "2026-06-09 21:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 46,
+      "referencia": "B001-000022",
+      "observacion": "Salida automatica por venta #27"
+    },
+    {
+      "id_movimiento": 105,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-06-15 08:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 45,
+      "referencia": "B001-000023",
+      "observacion": "Salida automatica por venta #28"
+    },
+    {
+      "id_movimiento": 106,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-06-15 08:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 23,
+      "referencia": "B001-000023",
+      "observacion": "Salida automatica por venta #28"
+    },
+    {
+      "id_movimiento": 107,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-06-15 08:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 46,
+      "referencia": "B001-000023",
+      "observacion": "Salida automatica por venta #28"
+    },
+    {
+      "id_movimiento": 108,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-06-15 08:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 45,
+      "referencia": "B001-000023",
+      "observacion": "Salida automatica por venta #28"
+    },
+    {
+      "id_movimiento": 109,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-06-21 17:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 19,
+      "referencia": "B001-000024",
+      "observacion": "Salida automatica por venta #29"
+    },
+    {
+      "id_movimiento": 110,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-06-21 17:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 41,
+      "referencia": "B001-000024",
+      "observacion": "Salida automatica por venta #29"
+    },
+    {
+      "id_movimiento": 111,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-06-21 17:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 54,
+      "referencia": "B001-000024",
+      "observacion": "Salida automatica por venta #29"
+    },
+    {
+      "id_movimiento": 112,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-06-21 17:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 44,
+      "referencia": "B001-000024",
+      "observacion": "Salida automatica por venta #29"
+    },
+    {
+      "id_movimiento": 113,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-06-27 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 22,
+      "referencia": "F001-000006",
+      "observacion": "Salida automatica por venta #30"
+    },
+    {
+      "id_movimiento": 114,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-06-27 09:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 38,
+      "referencia": "F001-000006",
+      "observacion": "Salida automatica por venta #30"
+    },
+    {
+      "id_movimiento": 115,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-07-04 08:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 18,
+      "referencia": "B001-000025",
+      "observacion": "Salida automatica por venta #31"
+    },
+    {
+      "id_movimiento": 116,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-07-04 08:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 38,
+      "referencia": "B001-000025",
+      "observacion": "Salida automatica por venta #31"
+    },
+    {
+      "id_movimiento": 117,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-07-04 08:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 48,
+      "referencia": "B001-000025",
+      "observacion": "Salida automatica por venta #31"
+    },
+    {
+      "id_movimiento": 118,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-07-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 19,
+      "referencia": "B001-000026",
+      "observacion": "Salida automatica por venta #32"
+    },
+    {
+      "id_movimiento": 119,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-07-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 47,
+      "referencia": "B001-000026",
+      "observacion": "Salida automatica por venta #32"
+    },
+    {
+      "id_movimiento": 120,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-07-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 13,
+      "referencia": "B001-000026",
+      "observacion": "Salida automatica por venta #32"
+    },
+    {
+      "id_movimiento": 121,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-07-09 21:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 48,
+      "referencia": "B001-000026",
+      "observacion": "Salida automatica por venta #32"
+    },
+    {
+      "id_movimiento": 122,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-07-15 10:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 18,
+      "referencia": "B001-000027",
+      "observacion": "Salida automatica por venta #33"
+    },
+    {
+      "id_movimiento": 123,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-07-15 10:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 32,
+      "referencia": "B001-000027",
+      "observacion": "Salida automatica por venta #33"
+    },
+    {
+      "id_movimiento": 124,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-07-21 17:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 14,
+      "referencia": "B001-000028",
+      "observacion": "Salida automatica por venta #34"
+    },
+    {
+      "id_movimiento": 125,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-07-21 17:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 36,
+      "referencia": "B001-000028",
+      "observacion": "Salida automatica por venta #34"
+    },
+    {
+      "id_movimiento": 126,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-07-27 11:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 35,
+      "referencia": "F001-000007",
+      "observacion": "Salida automatica por venta #35"
+    },
+    {
+      "id_movimiento": 127,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-07-27 11:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 31,
+      "referencia": "F001-000007",
+      "observacion": "Salida automatica por venta #35"
+    },
+    {
+      "id_movimiento": 128,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-07-27 11:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 26,
+      "referencia": "F001-000007",
+      "observacion": "Salida automatica por venta #35"
+    },
+    {
+      "id_movimiento": 129,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-08-04 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 45,
+      "referencia": "B001-000029",
+      "observacion": "Salida automatica por venta #36"
+    },
+    {
+      "id_movimiento": 130,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-08-04 10:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 37,
+      "referencia": "B001-000029",
+      "observacion": "Salida automatica por venta #36"
+    },
+    {
+      "id_movimiento": 131,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-08-09 18:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 35,
+      "referencia": "B001-000030",
+      "observacion": "Salida automatica por venta #37"
+    },
+    {
+      "id_movimiento": 132,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-08-09 18:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 44,
+      "referencia": "B001-000030",
+      "observacion": "Salida automatica por venta #37"
+    },
+    {
+      "id_movimiento": 133,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-08-15 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 24,
+      "referencia": "B001-000031",
+      "observacion": "Salida automatica por venta #38"
+    },
+    {
+      "id_movimiento": 134,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-08-15 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 33,
+      "referencia": "B001-000031",
+      "observacion": "Salida automatica por venta #38"
+    },
+    {
+      "id_movimiento": 135,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-08-15 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 43,
+      "referencia": "B001-000031",
+      "observacion": "Salida automatica por venta #38"
+    },
+    {
+      "id_movimiento": 136,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-08-21 18:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 38,
+      "referencia": "B001-000032",
+      "observacion": "Salida automatica por venta #39"
+    },
+    {
+      "id_movimiento": 137,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-08-21 18:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 9,
+      "referencia": "B001-000032",
+      "observacion": "Salida automatica por venta #39"
+    },
+    {
+      "id_movimiento": 138,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-08-21 18:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 38,
+      "referencia": "B001-000032",
+      "observacion": "Salida automatica por venta #39"
+    },
+    {
+      "id_movimiento": 139,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-08-21 18:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 35,
+      "referencia": "B001-000032",
+      "observacion": "Salida automatica por venta #39"
+    },
+    {
+      "id_movimiento": 140,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-08-27 10:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 46,
+      "referencia": "F001-000008",
+      "observacion": "Salida automatica por venta #40"
+    },
+    {
+      "id_movimiento": 141,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-08-27 10:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 36,
+      "referencia": "F001-000008",
+      "observacion": "Salida automatica por venta #40"
+    },
+    {
+      "id_movimiento": 142,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-09-04 11:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 35,
+      "referencia": "B001-000033",
+      "observacion": "Salida automatica por venta #41"
+    },
+    {
+      "id_movimiento": 143,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-09-04 11:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 7,
+      "referencia": "B001-000033",
+      "observacion": "Salida automatica por venta #41"
+    },
+    {
+      "id_movimiento": 144,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-09-04 11:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 41,
+      "referencia": "B001-000033",
+      "observacion": "Salida automatica por venta #41"
+    },
+    {
+      "id_movimiento": 145,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-09-04 11:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 33,
+      "referencia": "B001-000033",
+      "observacion": "Salida automatica por venta #41"
+    },
+    {
+      "id_movimiento": 146,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-09-09 20:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 30,
+      "referencia": "B001-000034",
+      "observacion": "Salida automatica por venta #42"
+    },
+    {
+      "id_movimiento": 147,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-09-09 20:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 43,
+      "referencia": "B001-000034",
+      "observacion": "Salida automatica por venta #42"
+    },
+    {
+      "id_movimiento": 148,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-09-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 29,
+      "referencia": "B001-000035",
+      "observacion": "Salida automatica por venta #43"
+    },
+    {
+      "id_movimiento": 149,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-09-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 34,
+      "referencia": "B001-000035",
+      "observacion": "Salida automatica por venta #43"
+    },
+    {
+      "id_movimiento": 150,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-09-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 33,
+      "referencia": "B001-000035",
+      "observacion": "Salida automatica por venta #43"
+    },
+    {
+      "id_movimiento": 151,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-09-21 21:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 41,
+      "referencia": "B001-000036",
+      "observacion": "Salida automatica por venta #44"
+    },
+    {
+      "id_movimiento": 152,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-09-21 21:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 45,
+      "referencia": "B001-000036",
+      "observacion": "Salida automatica por venta #44"
+    },
+    {
+      "id_movimiento": 153,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-09-27 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 22,
+      "referencia": "F001-000009",
+      "observacion": "Salida automatica por venta #45"
+    },
+    {
+      "id_movimiento": 154,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-09-27 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 27,
+      "referencia": "F001-000009",
+      "observacion": "Salida automatica por venta #45"
+    },
+    {
+      "id_movimiento": 155,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-09-27 12:18:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 44,
+      "referencia": "F001-000009",
+      "observacion": "Salida automatica por venta #45"
+    },
+    {
+      "id_movimiento": 156,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-10-04 10:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 38,
+      "referencia": "B001-000037",
+      "observacion": "Salida automatica por venta #46"
+    },
+    {
+      "id_movimiento": 157,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-10-04 10:34:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 25,
+      "referencia": "B001-000037",
+      "observacion": "Salida automatica por venta #46"
+    },
+    {
+      "id_movimiento": 158,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-10-09 18:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 41,
+      "referencia": "B001-000038",
+      "observacion": "Salida automatica por venta #47"
+    },
+    {
+      "id_movimiento": 159,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-10-09 18:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 16,
+      "referencia": "B001-000038",
+      "observacion": "Salida automatica por venta #47"
+    },
+    {
+      "id_movimiento": 160,
+      "id_producto": 5,
+      "fecha_movimiento": "2026-10-15 09:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 32,
+      "referencia": "B001-000039",
+      "observacion": "Salida automatica por venta #48"
+    },
+    {
+      "id_movimiento": 161,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-10-15 09:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 33,
+      "referencia": "B001-000039",
+      "observacion": "Salida automatica por venta #48"
+    },
+    {
+      "id_movimiento": 162,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-10-21 17:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 30,
+      "referencia": "B001-000040",
+      "observacion": "Salida automatica por venta #49"
+    },
+    {
+      "id_movimiento": 163,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-10-21 17:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 30,
+      "referencia": "B001-000040",
+      "observacion": "Salida automatica por venta #49"
+    },
+    {
+      "id_movimiento": 164,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-10-21 17:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 10,
+      "referencia": "B001-000040",
+      "observacion": "Salida automatica por venta #49"
+    },
+    {
+      "id_movimiento": 165,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-10-27 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 28,
+      "referencia": "F001-000010",
+      "observacion": "Salida automatica por venta #50"
+    },
+    {
+      "id_movimiento": 166,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-10-27 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 33,
+      "referencia": "F001-000010",
+      "observacion": "Salida automatica por venta #50"
+    },
+    {
+      "id_movimiento": 167,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-10-27 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 34,
+      "referencia": "F001-000010",
+      "observacion": "Salida automatica por venta #50"
+    },
+    {
+      "id_movimiento": 168,
+      "id_producto": 10,
+      "fecha_movimiento": "2026-11-04 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 7,
+      "referencia": "B001-000041",
+      "observacion": "Salida automatica por venta #51"
+    },
+    {
+      "id_movimiento": 169,
+      "id_producto": 18,
+      "fecha_movimiento": "2026-11-04 08:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 40,
+      "referencia": "B001-000041",
+      "observacion": "Salida automatica por venta #51"
+    },
+    {
+      "id_movimiento": 170,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-11-09 14:05:00",
+      "tipo_movimiento": "Compra",
+      "cantidad_mov": 24,
+      "stock_actual": 31,
+      "referencia": "OC-2026-1119",
+      "observacion": "Reposicion programada de almacen"
+    },
+    {
+      "id_movimiento": 171,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-11-09 17:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 26,
+      "referencia": "B001-000042",
+      "observacion": "Salida automatica por venta #52"
+    },
+    {
+      "id_movimiento": 172,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-11-09 17:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 33,
+      "referencia": "B001-000042",
+      "observacion": "Salida automatica por venta #52"
+    },
+    {
+      "id_movimiento": 173,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-11-09 17:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 4,
+      "referencia": "B001-000042",
+      "observacion": "Salida automatica por venta #52"
+    },
+    {
+      "id_movimiento": 174,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-11-09 17:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 55,
+      "referencia": "B001-000042",
+      "observacion": "Salida automatica por venta #52"
+    },
+    {
+      "id_movimiento": 175,
+      "id_producto": 17,
+      "fecha_movimiento": "2026-11-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 28,
+      "referencia": "B001-000043",
+      "observacion": "Salida automatica por venta #53"
+    },
+    {
+      "id_movimiento": 176,
+      "id_producto": 18,
+      "fecha_movimiento": "2026-11-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 34,
+      "referencia": "B001-000043",
+      "observacion": "Salida automatica por venta #53"
+    },
+    {
+      "id_movimiento": 177,
+      "id_producto": 12,
+      "fecha_movimiento": "2026-11-15 09:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 27,
+      "referencia": "B001-000043",
+      "observacion": "Salida automatica por venta #53"
+    },
+    {
+      "id_movimiento": 178,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-11-21 20:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 32,
+      "referencia": "B001-000044",
+      "observacion": "Salida automatica por venta #54"
+    },
+    {
+      "id_movimiento": 179,
+      "id_producto": 9,
+      "fecha_movimiento": "2026-11-21 20:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 21,
+      "referencia": "B001-000044",
+      "observacion": "Salida automatica por venta #54"
+    },
+    {
+      "id_movimiento": 180,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-11-21 20:12:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 40,
+      "referencia": "B001-000044",
+      "observacion": "Salida automatica por venta #54"
+    },
+    {
+      "id_movimiento": 181,
+      "id_producto": 15,
+      "fecha_movimiento": "2026-11-27 10:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 26,
+      "referencia": "F001-000011",
+      "observacion": "Salida automatica por venta #55"
+    },
+    {
+      "id_movimiento": 182,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-11-27 10:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 15,
+      "referencia": "F001-000011",
+      "observacion": "Salida automatica por venta #55"
+    },
+    {
+      "id_movimiento": 183,
+      "id_producto": 16,
+      "fecha_movimiento": "2026-11-27 10:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 26,
+      "referencia": "F001-000011",
+      "observacion": "Salida automatica por venta #55"
+    },
+    {
+      "id_movimiento": 184,
+      "id_producto": 20,
+      "fecha_movimiento": "2026-12-02 12:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 53,
+      "referencia": "B001-000045",
+      "observacion": "Salida automatica por venta #56"
+    },
+    {
+      "id_movimiento": 185,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-12-02 12:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 30,
+      "referencia": "B001-000045",
+      "observacion": "Salida automatica por venta #56"
+    },
+    {
+      "id_movimiento": 186,
+      "id_producto": 22,
+      "fecha_movimiento": "2026-12-02 12:55:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 38,
+      "referencia": "B001-000045",
+      "observacion": "Salida automatica por venta #56"
+    },
+    {
+      "id_movimiento": 187,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-12-05 18:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 23,
+      "referencia": "B001-000046",
+      "observacion": "Salida automatica por venta #57"
+    },
+    {
+      "id_movimiento": 188,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-12-05 18:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 13,
+      "referencia": "B001-000046",
+      "observacion": "Salida automatica por venta #57"
+    },
+    {
+      "id_movimiento": 189,
+      "id_producto": 23,
+      "fecha_movimiento": "2026-12-05 18:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 29,
+      "referencia": "B001-000046",
+      "observacion": "Salida automatica por venta #57"
+    },
+    {
+      "id_movimiento": 190,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-12-05 18:25:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -4,
+      "stock_actual": 29,
+      "referencia": "B001-000046",
+      "observacion": "Salida automatica por venta #57"
+    },
+    {
+      "id_movimiento": 191,
+      "id_producto": 13,
+      "fecha_movimiento": "2026-12-07 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -5,
+      "stock_actual": 36,
+      "referencia": "B001-000047",
+      "observacion": "Salida automatica por venta #58"
+    },
+    {
+      "id_movimiento": 192,
+      "id_producto": 7,
+      "fecha_movimiento": "2026-12-07 08:05:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 39,
+      "referencia": "B001-000047",
+      "observacion": "Salida automatica por venta #58"
+    },
+    {
+      "id_movimiento": 193,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-12-09 17:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 39,
+      "referencia": "B001-000048",
+      "observacion": "Salida automatica por venta #59"
+    },
+    {
+      "id_movimiento": 194,
+      "id_producto": 2,
+      "fecha_movimiento": "2026-12-09 17:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 40,
+      "referencia": "B001-000048",
+      "observacion": "Salida automatica por venta #59"
+    },
+    {
+      "id_movimiento": 195,
+      "id_producto": 24,
+      "fecha_movimiento": "2026-12-09 17:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 10,
+      "referencia": "B001-000048",
+      "observacion": "Salida automatica por venta #59"
+    },
+    {
+      "id_movimiento": 196,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-12-09 17:42:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -3,
+      "stock_actual": 20,
+      "referencia": "B001-000048",
+      "observacion": "Salida automatica por venta #59"
+    },
+    {
+      "id_movimiento": 197,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-12-11 09:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -2,
+      "stock_actual": 37,
+      "referencia": "F001-000012",
+      "observacion": "Salida automatica por venta #60"
+    },
+    {
+      "id_movimiento": 198,
+      "id_producto": 14,
+      "fecha_movimiento": "2026-12-11 09:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 27,
+      "referencia": "F001-000012",
+      "observacion": "Salida automatica por venta #60"
+    },
+    {
+      "id_movimiento": 199,
+      "id_producto": 8,
+      "fecha_movimiento": "2026-12-11 09:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -6,
+      "stock_actual": 27,
+      "referencia": "F001-000012",
+      "observacion": "Salida automatica por venta #60"
+    },
+    {
+      "id_movimiento": 200,
+      "id_producto": 21,
+      "fecha_movimiento": "2026-12-11 09:50:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -1,
+      "stock_actual": 37,
+      "referencia": "F001-000012",
+      "observacion": "Salida automatica por venta #60"
+    },
+    {
+      "id_movimiento": 201,
+      "id_producto": 1,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Ajuste",
+      "cantidad_mov": -22,
+      "stock_actual": 7,
+      "referencia": "AJU-2026-01",
+      "observacion": "Alta rotacion semanal - stock critico"
+    },
+    {
+      "id_movimiento": 202,
+      "id_producto": 3,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -27,
+      "stock_actual": 6,
+      "referencia": "AJU-2026-03",
+      "observacion": "Demanda alta por temporada de verano"
+    },
+    {
+      "id_movimiento": 203,
+      "id_producto": 4,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -33,
+      "stock_actual": 8,
+      "referencia": "AJU-2026-04",
+      "observacion": "Pedido mayorista en mostrador"
+    },
+    {
+      "id_movimiento": 204,
+      "id_producto": 6,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Merma",
+      "cantidad_mov": 1,
+      "stock_actual": 5,
+      "referencia": "AJU-2026-06",
+      "observacion": "Bolsas danadas en manipulacion de almacen"
+    },
+    {
+      "id_movimiento": 205,
+      "id_producto": 11,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Venta",
+      "cantidad_mov": -28,
+      "stock_actual": 9,
+      "referencia": "AJU-2026-11",
+      "observacion": "Alta rotacion fin de semana"
+    },
+    {
+      "id_movimiento": 206,
+      "id_producto": 19,
+      "fecha_movimiento": "2026-12-11 10:30:00",
+      "tipo_movimiento": "Merma",
+      "cantidad_mov": -14,
+      "stock_actual": 6,
+      "referencia": "AJU-2026-19",
+      "observacion": "Retiro de lote proximo a vencer"
+    }
+  ],
+  "despachos": [
+    {
+      "id_despacho": 1,
+      "codigo_despacho": "DSP-2026-0001",
+      "id_venta": 2,
+      "id_comprobante": 2,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-01-09 19:42:00",
+      "fecha_programada": "2026-01-09 20:27:00",
+      "fecha_entrega": "2026-01-09 20:26:00",
+      "tiempo_entrega_min": 44,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 2,
+      "codigo_despacho": "DSP-2026-0002",
+      "id_venta": 5,
+      "id_comprobante": 5,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-01-27 12:34:00",
+      "fecha_programada": "2026-01-27 13:19:00",
+      "fecha_entrega": "2026-01-27 13:05:00",
+      "tiempo_entrega_min": 31,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 3,
+      "codigo_despacho": "DSP-2026-0003",
+      "id_venta": 7,
+      "id_comprobante": 7,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-02-09 19:50:00",
+      "fecha_programada": "2026-02-09 20:35:00",
+      "fecha_entrega": "2026-02-09 20:14:00",
+      "tiempo_entrega_min": 24,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 4,
+      "codigo_despacho": "DSP-2026-0004",
+      "id_venta": 10,
+      "id_comprobante": 10,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-02-27 12:05:00",
+      "fecha_programada": "2026-02-27 12:50:00",
+      "fecha_entrega": "2026-02-27 12:46:00",
+      "tiempo_entrega_min": 41,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 5,
+      "codigo_despacho": "DSP-2026-0005",
+      "id_venta": 12,
+      "id_comprobante": 12,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-03-09 21:34:00",
+      "fecha_programada": "2026-03-09 22:19:00",
+      "fecha_entrega": "2026-03-09 22:04:00",
+      "tiempo_entrega_min": 30,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 6,
+      "codigo_despacho": "DSP-2026-0006",
+      "id_venta": 15,
+      "id_comprobante": 15,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-03-27 12:42:00",
+      "fecha_programada": "2026-03-27 13:27:00",
+      "fecha_entrega": "2026-03-27 13:27:00",
+      "tiempo_entrega_min": 45,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 7,
+      "codigo_despacho": "DSP-2026-0007",
+      "id_venta": 17,
+      "id_comprobante": 17,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-04-09 21:25:00",
+      "fecha_programada": "2026-04-09 22:10:00",
+      "fecha_entrega": "2026-04-09 22:13:00",
+      "tiempo_entrega_min": 48,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 8,
+      "codigo_despacho": "DSP-2026-0008",
+      "id_venta": 20,
+      "id_comprobante": 20,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-04-27 11:25:00",
+      "fecha_programada": "2026-04-27 12:10:00",
+      "fecha_entrega": "2026-04-27 12:03:00",
+      "tiempo_entrega_min": 38,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 9,
+      "codigo_despacho": "DSP-2026-0009",
+      "id_venta": 22,
+      "id_comprobante": 22,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-05-09 18:18:00",
+      "fecha_programada": "2026-05-09 19:03:00",
+      "fecha_entrega": "2026-05-09 18:56:00",
+      "tiempo_entrega_min": 38,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 10,
+      "codigo_despacho": "DSP-2026-0010",
+      "id_venta": 25,
+      "id_comprobante": 25,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-05-27 12:42:00",
+      "fecha_programada": "2026-05-27 13:27:00",
+      "fecha_entrega": "2026-05-27 13:05:00",
+      "tiempo_entrega_min": 23,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 11,
+      "codigo_despacho": "DSP-2026-0011",
+      "id_venta": 27,
+      "id_comprobante": 27,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-06-09 21:05:00",
+      "fecha_programada": "2026-06-09 21:50:00",
+      "fecha_entrega": "2026-06-09 21:37:00",
+      "tiempo_entrega_min": 32,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 12,
+      "codigo_despacho": "DSP-2026-0012",
+      "id_venta": 30,
+      "id_comprobante": 30,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-06-27 09:25:00",
+      "fecha_programada": "2026-06-27 10:10:00",
+      "fecha_entrega": "2026-06-27 10:02:00",
+      "tiempo_entrega_min": 37,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 13,
+      "codigo_despacho": "DSP-2026-0013",
+      "id_venta": 32,
+      "id_comprobante": 32,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-07-09 21:25:00",
+      "fecha_programada": "2026-07-09 22:10:00",
+      "fecha_entrega": "2026-07-09 22:13:00",
+      "tiempo_entrega_min": 48,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 14,
+      "codigo_despacho": "DSP-2026-0014",
+      "id_venta": 35,
+      "id_comprobante": 35,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-07-27 11:50:00",
+      "fecha_programada": "2026-07-27 12:35:00",
+      "fecha_entrega": "2026-07-27 12:20:00",
+      "tiempo_entrega_min": 30,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 15,
+      "codigo_despacho": "DSP-2026-0015",
+      "id_venta": 37,
+      "id_comprobante": 37,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-08-09 18:55:00",
+      "fecha_programada": "2026-08-09 19:40:00",
+      "fecha_entrega": "2026-08-09 19:36:00",
+      "tiempo_entrega_min": 41,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 16,
+      "codigo_despacho": "DSP-2026-0016",
+      "id_venta": 40,
+      "id_comprobante": 40,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-08-27 10:42:00",
+      "fecha_programada": "2026-08-27 11:27:00",
+      "fecha_entrega": "2026-08-27 11:04:00",
+      "tiempo_entrega_min": 22,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 17,
+      "codigo_despacho": "DSP-2026-0017",
+      "id_venta": 42,
+      "id_comprobante": 42,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-09-09 20:25:00",
+      "fecha_programada": "2026-09-09 21:10:00",
+      "fecha_entrega": "2026-09-09 21:03:00",
+      "tiempo_entrega_min": 38,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 18,
+      "codigo_despacho": "DSP-2026-0018",
+      "id_venta": 45,
+      "id_comprobante": 45,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-09-27 12:18:00",
+      "fecha_programada": "2026-09-27 13:03:00",
+      "fecha_entrega": "2026-09-27 12:42:00",
+      "tiempo_entrega_min": 24,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 19,
+      "codigo_despacho": "DSP-2026-0019",
+      "id_venta": 47,
+      "id_comprobante": 47,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-10-09 18:55:00",
+      "fecha_programada": "2026-10-09 19:40:00",
+      "fecha_entrega": "2026-10-09 19:24:00",
+      "tiempo_entrega_min": 29,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 20,
+      "codigo_despacho": "DSP-2026-0020",
+      "id_venta": 50,
+      "id_comprobante": 50,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-10-27 08:42:00",
+      "fecha_programada": "2026-10-27 09:27:00",
+      "fecha_entrega": "2026-10-27 09:26:00",
+      "tiempo_entrega_min": 44,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 21,
+      "codigo_despacho": "DSP-2026-0021",
+      "id_venta": 52,
+      "id_comprobante": 52,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-11-09 17:05:00",
+      "fecha_programada": "2026-11-09 17:50:00",
+      "fecha_entrega": "2026-11-09 17:50:00",
+      "tiempo_entrega_min": 45,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 22,
+      "codigo_despacho": "DSP-2026-0022",
+      "id_venta": 55,
+      "id_comprobante": 55,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Catering Eventos Norte E.I.R.L.",
+      "telefono_contacto": "993214567",
+      "direccion_entrega": "Av. Micaela Bastidas 812, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-11-27 10:05:00",
+      "fecha_programada": "2026-11-27 10:50:00",
+      "fecha_entrega": "2026-11-27 10:39:00",
+      "tiempo_entrega_min": 34,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 23,
+      "codigo_despacho": "DSP-2026-0023",
+      "id_venta": 57,
+      "id_comprobante": 57,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Jose Luis Torres Salazar",
+      "telefono_contacto": "976543210",
+      "direccion_entrega": "Av. Belaunde Oeste 389, Comas",
+      "distrito": "Comas",
+      "repartidor": "Marco Diaz (A pie - Zona)",
+      "estado": "ENTREGADO",
+      "fecha_creacion": "2026-12-05 18:25:00",
+      "fecha_programada": "2026-12-05 19:10:00",
+      "fecha_entrega": "2026-12-05 19:05:00",
+      "tiempo_entrega_min": 40,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 24,
+      "codigo_despacho": "DSP-2026-0024",
+      "id_venta": 58,
+      "id_comprobante": 58,
+      "modalidad": "RECOJO_TIENDA",
+      "destinatario": "Cliente Varios",
+      "telefono_contacto": "987000111",
+      "direccion_entrega": "Mostrador - Av. Universitaria 4520, Comas",
+      "distrito": "Comas",
+      "repartidor": "Luis Paredes (Moto 01)",
+      "estado": "EN_CAMINO",
+      "fecha_creacion": "2026-12-07 08:05:00",
+      "fecha_programada": "2026-12-07 08:50:00",
+      "fecha_entrega": null,
+      "tiempo_entrega_min": null,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 25,
+      "codigo_despacho": "DSP-2026-0025",
+      "id_venta": 59,
+      "id_comprobante": 59,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Rosa Angelica Huaman Flores",
+      "telefono_contacto": "945678912",
+      "direccion_entrega": "Ca. Las Palmeras 142, Urb. San Agustin, Comas",
+      "distrito": "Comas",
+      "repartidor": "Kevin Rios (Moto 02)",
+      "estado": "EN_PREPARACION",
+      "fecha_creacion": "2026-12-09 17:42:00",
+      "fecha_programada": "2026-12-09 18:27:00",
+      "fecha_entrega": null,
+      "tiempo_entrega_min": null,
+      "observaciones": "Pedido empaquetado con boleta adjunta"
+    },
+    {
+      "id_despacho": 26,
+      "codigo_despacho": "DSP-2026-0026",
+      "id_venta": 60,
+      "id_comprobante": 60,
+      "modalidad": "DELIVERY_LOCAL",
+      "destinatario": "Restaurante El Sabor Norteno S.A.C.",
+      "telefono_contacto": "998765432",
+      "direccion_entrega": "Av. Universitaria 4610, Comas",
+      "distrito": "Comas",
+      "repartidor": null,
+      "estado": "PENDIENTE",
+      "fecha_creacion": "2026-12-11 09:50:00",
+      "fecha_programada": "2026-12-11 10:35:00",
+      "fecha_entrega": null,
+      "tiempo_entrega_min": null,
+      "observaciones": "Pendiente de armado en almacen"
+    }
+  ],
+  "ordenes_reposicion": [
+    {
+      "id_orden": 1,
+      "codigo_orden": "OC-2026-0091",
+      "id_producto": 1,
+      "id_proveedor": 1,
+      "cantidad_solicitada": 25,
+      "costo_unitario_est": 17.2,
+      "costo_total_est": 430.0,
+      "estado": "PENDIENTE",
+      "fecha_solicitud": "2026-12-11 11:00:00",
+      "fecha_recepcion": null,
+      "observacion": "Reposicion urgente por stock critico de Arroz 5kg"
+    },
+    {
+      "id_orden": 2,
+      "codigo_orden": "OC-2026-0092",
+      "id_producto": 3,
+      "id_proveedor": 2,
+      "cantidad_solicitada": 30,
+      "costo_unitario_est": 3.8,
+      "costo_total_est": 114.0,
+      "estado": "APROBADA",
+      "fecha_solicitud": "2026-12-11 11:15:00",
+      "fecha_recepcion": null,
+      "observacion": "Aprobada por gerencia para entrega manana"
+    },
+    {
+      "id_orden": 3,
+      "codigo_orden": "OC-2026-0093",
+      "id_producto": 6,
+      "id_proveedor": 3,
+      "cantidad_solicitada": 20,
+      "costo_unitario_est": 6.9,
+      "costo_total_est": 138.0,
+      "estado": "PENDIENTE",
+      "fecha_solicitud": "2026-12-11 11:30:00",
+      "fecha_recepcion": null,
+      "observacion": "Reemplazo por merma de detergente"
+    },
+    {
+      "id_orden": 4,
+      "codigo_orden": "OC-2026-0088",
+      "id_producto": 5,
+      "id_proveedor": 1,
+      "cantidad_solicitada": 30,
+      "costo_unitario_est": 3.3,
+      "costo_total_est": 99.0,
+      "estado": "RECIBIDA",
+      "fecha_solicitud": "2026-12-04 09:00:00",
+      "fecha_recepcion": "2026-12-05 15:20:00",
+      "observacion": "Ingresado conforme en almacen"
+    }
+  ]
+}

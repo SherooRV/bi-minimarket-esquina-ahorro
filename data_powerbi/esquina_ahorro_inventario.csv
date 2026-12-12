@@ -1,0 +1,25 @@
+﻿id_producto,sku,nombre_producto,id_categoria,id_proveedor,nombre_categoria,proveedor,proveedor_telefono,precio_venta,costo_unitario,stock_minimo,unidad_medida,activo,stock_actual,unidades_vendidas,estado_stock,cantidad_sugerida,valor_inventario_costo,margen_unitario,margen_pct
+1,SKU-001,Arroz Superior Bolsa 5 kg,1,1,Abarrotes,Distribuidora Lima Norte S.A.C.,987654321,21.5,17.2,12,BOLSA,1,7,19,Critico - Reponer,17,120.4,4.3,20
+2,SKU-002,Aceite Vegetal Botella 900 ml,1,1,Abarrotes,Distribuidora Lima Norte S.A.C.,987654321,8.9,6.8,15,BOTELLA,1,40,12,Optimo,0,272,2.1,23.6
+3,SKU-003,Gaseosa Sabor Naranja 1.5 L,2,2,Bebidas,Comercializadora Andina E.I.R.L.,945112233,5.5,3.8,18,BOTELLA,1,6,27,Critico - Reponer,30,22.8,1.7,30.9
+4,SKU-004,Agua Mineral Sin Gas 625 ml,2,2,Bebidas,Comercializadora Andina E.I.R.L.,945112233,2,1.1,20,BOTELLA,1,8,28,Critico - Reponer,32,8.8,0.9,45
+5,SKU-005,Leche Evaporada Tarro 400 g,3,1,Lacteos,Distribuidora Lima Norte S.A.C.,987654321,4.2,3.3,15,TARRO,1,32,22,Optimo,0,105.6,0.9,21.4
+6,SKU-006,Detergente en Polvo Bolsa 800 g,4,3,Limpieza,Insumos del Hogar S.A.,991223344,9.5,6.9,10,BOLSA,1,5,42,Critico - Reponer,15,34.5,2.6,27.4
+7,SKU-007,Azucar Rubia Domestica 1 kg,1,4,Abarrotes,Alicorp Distribucion Comas S.A.C.,984556677,4.6,3.5,18,BOLSA,1,39,26,Optimo,0,136.5,1.1,23.9
+8,SKU-008,Fideos Tallarin Grueso 500 g,1,4,Abarrotes,Alicorp Distribucion Comas S.A.C.,984556677,3.4,2.4,15,PAQUETE,1,27,33,Optimo,3,64.8,1,29.4
+9,SKU-009,Atun Filete en Aceite Lata 170 g,1,1,Abarrotes,Distribuidora Lima Norte S.A.C.,987654321,6.8,5.1,14,LATA,1,21,32,Optimo,7,107.1,1.7,25
+10,SKU-010,Menestra Lenteja Calidad Extra 500 g,1,4,Abarrotes,Alicorp Distribucion Comas S.A.C.,984556677,5.2,3.9,12,BOLSA,1,7,36,Critico - Reponer,17,27.3,1.3,25
+11,SKU-011,Gaseosa Cola Negra 2.25 L,2,2,Bebidas,Comercializadora Andina E.I.R.L.,945112233,8.5,6.2,16,BOTELLA,1,9,29,Critico - Reponer,23,55.8,2.3,27.1
+12,SKU-012,Jugo Nectar Durazno Caja 1 L,2,2,Bebidas,Comercializadora Andina E.I.R.L.,945112233,5.2,3.7,14,CAJA,1,27,30,Optimo,1,99.9,1.5,28.8
+13,SKU-013,Bebida Rehidratante Mora 500 ml,2,2,Bebidas,Comercializadora Andina E.I.R.L.,945112233,3.5,2.3,18,BOTELLA,1,36,26,Optimo,0,82.8,1.2,34.3
+14,SKU-014,Yogurt Bebible Fresa 1 kg,3,1,Lacteos,Distribuidora Lima Norte S.A.C.,987654321,7.9,6,12,BOTELLA,1,27,20,Optimo,0,162,1.9,24.1
+15,SKU-015,Mantequilla con Sal Barra 200 g,3,1,Lacteos,Distribuidora Lima Norte S.A.C.,987654321,8.2,6.4,10,BARRA,1,26,18,Optimo,0,166.4,1.8,22
+16,SKU-016,Queso Fresco Pasteurizado 250 g,3,1,Lacteos,Distribuidora Lima Norte S.A.C.,987654321,7.5,5.7,10,PAQUETE,1,26,21,Optimo,0,148.2,1.8,24
+17,SKU-017,Lejia Desinfectante Botella 1 L,4,3,Limpieza,Insumos del Hogar S.A.,991223344,4.8,3.2,15,BOTELLA,1,28,25,Optimo,2,89.6,1.6,33.3
+18,SKU-018,Lavavajillas Liquido Limon 750 ml,4,3,Limpieza,Insumos del Hogar S.A.,991223344,7.2,5.1,12,BOTELLA,1,34,14,Optimo,0,173.4,2.1,29.2
+19,SKU-019,Pan de Molde Blanco Bolsa 480 g,5,5,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,977334455,7.5,5.6,12,BOLSA,1,6,48,Critico - Reponer,18,33.6,1.9,25.3
+20,SKU-020,Galletas Soda Pack x6,5,5,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,977334455,4.5,3.2,20,PACK,1,53,23,Optimo,0,169.6,1.3,28.9
+21,SKU-021,Papas Fritas Clasicas Familiar 140 g,5,5,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,977334455,6.5,4.6,14,BOLSA,1,37,21,Optimo,0,170.2,1.9,29.2
+22,SKU-022,Papel Higienico Doble Hoja x4,6,6,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,966221100,6.9,5,16,PACK,1,38,20,Optimo,0,190,1.9,27.5
+23,SKU-023,Jabon de Tocador Pack x3,6,6,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,966221100,7.8,5.7,12,PACK,1,29,23,Optimo,0,165.3,2.1,26.9
+24,SKU-024,Shampoo Nutritivo Frasco 400 ml,6,6,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,966221100,14.9,11.2,10,FRASCO,1,10,27,Critico - Reponer,10,112,3.7,24.8
