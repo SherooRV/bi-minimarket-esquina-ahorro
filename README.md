@@ -48,9 +48,19 @@ bi-minimarket-esquina-ahorro/
 │   └── generar_datos_semilla.py      # Script reproducible para regenerar SQL y JSON
 ├── dax/
 │   └── medidas_dax_completas.txt     # 24 medidas DAX (Ventas, Inventario, Boletas, Despachos)
+├── data_powerbi/                     # Datasets CSV listos para refrescar Power BI sin MySQL
+│   ├── esquina_ahorro_ventas.csv
+│   ├── esquina_ahorro_inventario.csv
+│   ├── esquina_ahorro_comprobantes.csv
+│   └── esquina_ahorro_despachos.csv
 ├── docs/
-│   ├── AUDITORIA_ESTRUCTURA_UTP.md   # Revisión completa contra UTP+class.html y correcciones urgentes
-│   ├── DIAGRAMAS_SISTEMA.md          # Diagramas Mermaid (Macroprocesos, BPMN, Casos de Uso, Arquitectura, ER)
+│   ├── Proyecto_Final_La_Esquina_del_Ahorro_UTP.docx  # Documento oficial UTP (editable)
+│   ├── Proyecto_Final_La_Esquina_del_Ahorro_UTP.pdf   # Versión PDF (35 págs., índices actualizados)
+│   ├── assets/                       # 5 diagramas técnicos PNG + 5 capturas reales de la app
+│   ├── generar_diagramas.py          # Script reproducible de diagramas PNG
+│   ├── generar_documento_utp.py      # Script reproducible DOCX + PDF (Word COM)
+│   ├── AUDITORIA_ESTRUCTURA_UTP.md   # Revisión completa contra UTP+class.html
+│   ├── DIAGRAMAS_SISTEMA.md          # Diagramas Mermaid de respaldo
 │   └── ACTUALIZACION_CANVA.md        # Guion diapositiva por diapositiva para Canva (15–20 min)
 ├── bd_minimarket_esquina.sql         # Script MySQL todo-en-uno (DDL + Seed + Vistas)
 ├── Power BI.pbix                     # Archivo de Power BI Desktop

@@ -1,0 +1,176 @@
+﻿id_detalle_venta,id_venta,fecha_venta,turno,metodo_pago,tipo_comprobante,numero_comprobante,estado_comprobante,sku,nombre_producto,nombre_categoria,proveedor,cantidad,precio_unitario,costo_unitario,ingreso_linea,costo_linea
+172,60,2026-12-11 09:50:00,Manana,Yape,FACTURA,F001-000012,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,2,8.5,6.2,17,12.4
+173,60,2026-12-11 09:50:00,Manana,Yape,FACTURA,F001-000012,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,1,7.9,6,7.9,6
+174,60,2026-12-11 09:50:00,Manana,Yape,FACTURA,F001-000012,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,6,3.4,2.4,20.4,14.4
+175,60,2026-12-11 09:50:00,Manana,Yape,FACTURA,F001-000012,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,1,6.5,4.6,6.5,4.6
+168,59,2026-12-09 17:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000048,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,1,8.5,6.2,8.5,6.2
+169,59,2026-12-09 17:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000048,EMITIDA,SKU-002,Aceite Vegetal Botella 900 ml,Abarrotes,Distribuidora Lima Norte S.A.C.,3,8.9,6.8,26.7,20.4
+170,59,2026-12-09 17:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000048,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,14.9,11.2,44.7,33.6
+171,59,2026-12-09 17:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000048,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,7.5,5.6,22.5,16.8
+166,58,2026-12-07 08:05:00,Manana,Plin,BOLETA,B001-000047,EMITIDA,SKU-013,Bebida Rehidratante Mora 500 ml,Bebidas,Comercializadora Andina E.I.R.L.,5,3.5,2.3,17.5,11.5
+167,58,2026-12-07 08:05:00,Manana,Plin,BOLETA,B001-000047,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,6,4.6,3.5,27.6,21
+162,57,2026-12-05 18:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000046,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,7.5,5.6,22.5,16.8
+163,57,2026-12-05 18:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000046,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,2,14.9,11.2,29.8,22.4
+164,57,2026-12-05 18:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000046,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,7.8,5.7,7.8,5.7
+165,57,2026-12-05 18:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000046,EMITIDA,SKU-001,Arroz Superior Bolsa 5 kg,Abarrotes,Distribuidora Lima Norte S.A.C.,4,21.5,17.2,86,68.8
+159,56,2026-12-02 12:55:00,Manana,Yape,BOLETA,B001-000045,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,2,4.5,3.2,9,6.4
+160,56,2026-12-02 12:55:00,Manana,Yape,BOLETA,B001-000045,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,2,7.8,5.7,15.6,11.4
+161,56,2026-12-02 12:55:00,Manana,Yape,BOLETA,B001-000045,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,4,6.9,5,27.6,20
+156,55,2026-11-27 10:05:00,Manana,Plin,FACTURA,F001-000011,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,1,8.2,6.4,8.2,6.4
+157,55,2026-11-27 10:05:00,Manana,Plin,FACTURA,F001-000011,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,14.9,11.2,44.7,33.6
+158,55,2026-11-27 10:05:00,Manana,Plin,FACTURA,F001-000011,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,4,7.5,5.7,30,22.8
+153,54,2026-11-21 20:12:00,Tarde/Noche,Efectivo,BOLETA,B001-000044,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,4,7.8,5.7,31.2,22.8
+154,54,2026-11-21 20:12:00,Tarde/Noche,Efectivo,BOLETA,B001-000044,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,4,6.8,5.1,27.2,20.4
+155,54,2026-11-21 20:12:00,Tarde/Noche,Efectivo,BOLETA,B001-000044,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,3,8.5,6.2,25.5,18.6
+150,53,2026-11-15 09:42:00,Manana,Yape,BOLETA,B001-000043,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,5,4.8,3.2,24,16
+151,53,2026-11-15 09:42:00,Manana,Yape,BOLETA,B001-000043,EMITIDA,SKU-018,Lavavajillas Liquido Limon 750 ml,Limpieza,Insumos del Hogar S.A.,6,7.2,5.1,43.2,30.6
+152,53,2026-11-15 09:42:00,Manana,Yape,BOLETA,B001-000043,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.2,3.7,31.2,22.2
+146,52,2026-11-09 17:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000042,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,5,7.5,5.6,37.5,28
+147,52,2026-11-09 17:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000042,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,1,3.4,2.4,3.4,2.4
+148,52,2026-11-09 17:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000042,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+149,52,2026-11-09 17:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000042,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,6,4.5,3.2,27,19.2
+144,51,2026-11-04 08:42:00,Manana,Plin,BOLETA,B001-000041,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,6,5.2,3.9,31.2,23.4
+145,51,2026-11-04 08:42:00,Manana,Plin,BOLETA,B001-000041,EMITIDA,SKU-018,Lavavajillas Liquido Limon 750 ml,Limpieza,Insumos del Hogar S.A.,6,7.2,5.1,43.2,30.6
+141,50,2026-10-27 08:42:00,Manana,Yape,FACTURA,F001-000010,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,2,7.9,6,15.8,12
+142,50,2026-10-27 08:42:00,Manana,Yape,FACTURA,F001-000010,EMITIDA,SKU-001,Arroz Superior Bolsa 5 kg,Abarrotes,Distribuidora Lima Norte S.A.C.,6,21.5,17.2,129,103.2
+143,50,2026-10-27 08:42:00,Manana,Yape,FACTURA,F001-000010,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,4,3.4,2.4,13.6,9.6
+138,49,2026-10-21 17:50:00,Tarde/Noche,Tarjeta,BOLETA,B001-000040,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,6,7.9,6,47.4,36
+139,49,2026-10-21 17:50:00,Tarde/Noche,Tarjeta,BOLETA,B001-000040,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,5,7.5,5.7,37.5,28.5
+140,49,2026-10-21 17:50:00,Tarde/Noche,Tarjeta,BOLETA,B001-000040,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+136,48,2026-10-15 09:12:00,Manana,Plin,BOLETA,B001-000039,EMITIDA,SKU-005,Leche Evaporada Tarro 400 g,Lacteos,Distribuidora Lima Norte S.A.C.,6,4.2,3.3,25.2,19.8
+137,48,2026-10-15 09:12:00,Manana,Plin,BOLETA,B001-000039,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,1,4.8,3.2,4.8,3.2
+134,47,2026-10-09 18:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000038,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,3,2,1.1,6,3.3
+135,47,2026-10-09 18:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000038,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+132,46,2026-10-04 10:34:00,Manana,Yape,BOLETA,B001-000037,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,6.5,4.6,19.5,13.8
+133,46,2026-10-04 10:34:00,Manana,Yape,BOLETA,B001-000037,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,6,6.8,5.1,40.8,30.6
+129,45,2026-09-27 12:18:00,Manana,Plin,FACTURA,F001-000009,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,2,9.5,6.9,19,13.8
+130,45,2026-09-27 12:18:00,Manana,Plin,FACTURA,F001-000009,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,2,8.2,6.4,16.4,12.8
+131,45,2026-09-27 12:18:00,Manana,Plin,FACTURA,F001-000009,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,1,2,1.1,2,1.1
+127,44,2026-09-21 21:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000036,EMITIDA,SKU-013,Bebida Rehidratante Mora 500 ml,Bebidas,Comercializadora Andina E.I.R.L.,5,3.5,2.3,17.5,11.5
+128,44,2026-09-21 21:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000036,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,3,2,1.1,6,3.3
+124,43,2026-09-15 09:42:00,Manana,Yape,BOLETA,B001-000035,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,1,8.2,6.4,8.2,6.4
+125,43,2026-09-15 09:42:00,Manana,Yape,BOLETA,B001-000035,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,1,4.8,3.2,4.8,3.2
+126,43,2026-09-15 09:42:00,Manana,Yape,BOLETA,B001-000035,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,2,5.5,3.8,11,7.6
+122,42,2026-09-09 20:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000034,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,3,8.2,6.4,24.6,19.2
+123,42,2026-09-09 20:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000034,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,3,8.5,6.2,25.5,18.6
+118,41,2026-09-04 11:05:00,Manana,Plin,BOLETA,B001-000033,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,3,5.5,3.8,16.5,11.4
+119,41,2026-09-04 11:05:00,Manana,Plin,BOLETA,B001-000033,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,2,7.5,5.6,15,11.2
+120,41,2026-09-04 11:05:00,Manana,Plin,BOLETA,B001-000033,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,1,6.5,4.6,6.5,4.6
+121,41,2026-09-04 11:05:00,Manana,Plin,BOLETA,B001-000033,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,2,5.2,3.7,10.4,7.4
+116,40,2026-08-27 10:42:00,Manana,Yape,FACTURA,F001-000008,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,2,8.5,6.2,17,12.4
+117,40,2026-08-27 10:42:00,Manana,Yape,FACTURA,F001-000008,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,2,7.9,6,15.8,12
+112,39,2026-08-21 18:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000032,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,3,7.9,6,23.7,18
+113,39,2026-08-21 18:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000032,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,5,7.5,5.6,37.5,28
+114,39,2026-08-21 18:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000032,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,2,5.5,3.8,11,7.6
+115,39,2026-08-21 18:05:00,Tarde/Noche,Tarjeta,BOLETA,B001-000032,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,4,7.5,5.7,30,22.8
+109,38,2026-08-15 08:42:00,Manana,Plin,BOLETA,B001-000031,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,2,9.5,6.9,19,13.8
+110,38,2026-08-15 08:42:00,Manana,Plin,BOLETA,B001-000031,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,6,8.2,6.4,49.2,38.4
+111,38,2026-08-15 08:42:00,Manana,Plin,BOLETA,B001-000031,EMITIDA,SKU-002,Aceite Vegetal Botella 900 ml,Abarrotes,Distribuidora Lima Norte S.A.C.,1,8.9,6.8,8.9,6.8
+107,37,2026-08-09 18:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000030,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,2,4.8,3.2,9.6,6.4
+108,37,2026-08-09 18:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000030,EMITIDA,SKU-002,Aceite Vegetal Botella 900 ml,Abarrotes,Distribuidora Lima Norte S.A.C.,1,8.9,6.8,8.9,6.8
+105,36,2026-08-04 10:50:00,Manana,Yape,BOLETA,B001-000029,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,2,4.6,3.5,9.2,7
+106,36,2026-08-04 10:50:00,Manana,Yape,BOLETA,B001-000029,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,6,4.8,3.2,28.8,19.2
+102,35,2026-07-27 11:50:00,Manana,Plin,FACTURA,F001-000007,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.2,3.7,31.2,22.2
+103,35,2026-07-27 11:50:00,Manana,Plin,FACTURA,F001-000007,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,4,6.8,5.1,27.2,20.4
+104,35,2026-07-27 11:50:00,Manana,Plin,FACTURA,F001-000007,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+100,34,2026-07-21 17:18:00,Tarde/Noche,Efectivo,BOLETA,B001-000028,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,5,7.5,5.6,37.5,28
+101,34,2026-07-21 17:18:00,Tarde/Noche,Efectivo,BOLETA,B001-000028,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,7.8,5.7,23.4,17.1
+98,33,2026-07-15 10:55:00,Manana,Yape,BOLETA,B001-000027,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,14.9,11.2,14.9,11.2
+99,33,2026-07-15 10:55:00,Manana,Yape,BOLETA,B001-000027,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+94,32,2026-07-09 21:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000026,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,2,14.9,11.2,29.8,22.4
+95,32,2026-07-09 21:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000026,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,2,4.6,3.5,9.2,7
+96,32,2026-07-09 21:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000026,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,5.2,3.9,26,19.5
+97,32,2026-07-09 21:25:00,Tarde/Noche,Tarjeta,BOLETA,B001-000026,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,6,2,1.1,12,6.6
+91,31,2026-07-04 08:55:00,Manana,Plin,BOLETA,B001-000025,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,4,5.2,3.9,20.8,15.6
+92,31,2026-07-04 08:55:00,Manana,Plin,BOLETA,B001-000025,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,3,3.4,2.4,10.2,7.2
+93,31,2026-07-04 08:55:00,Manana,Plin,BOLETA,B001-000025,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,5,8.5,6.2,42.5,31
+89,30,2026-06-27 09:25:00,Manana,Yape,FACTURA,F001-000006,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,3,5.2,3.9,15.6,11.7
+90,30,2026-06-27 09:25:00,Manana,Yape,FACTURA,F001-000006,EMITIDA,SKU-005,Leche Evaporada Tarro 400 g,Lacteos,Distribuidora Lima Norte S.A.C.,6,4.2,3.3,25.2,19.8
+85,29,2026-06-21 17:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000024,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,4,7.5,5.6,30,22.4
+86,29,2026-06-21 17:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000024,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,2,3.4,2.4,6.8,4.8
+87,29,2026-06-21 17:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000024,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,3,2,1.1,6,3.3
+88,29,2026-06-21 17:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000024,EMITIDA,SKU-005,Leche Evaporada Tarro 400 g,Lacteos,Distribuidora Lima Norte S.A.C.,1,4.2,3.3,4.2,3.3
+81,28,2026-06-15 08:12:00,Manana,Plin,BOLETA,B001-000023,EMITIDA,SKU-005,Leche Evaporada Tarro 400 g,Lacteos,Distribuidora Lima Norte S.A.C.,4,4.2,3.3,16.8,13.2
+82,28,2026-06-15 08:12:00,Manana,Plin,BOLETA,B001-000023,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,7.5,5.6,22.5,16.8
+83,28,2026-06-15 08:12:00,Manana,Plin,BOLETA,B001-000023,EMITIDA,SKU-013,Bebida Rehidratante Mora 500 ml,Bebidas,Comercializadora Andina E.I.R.L.,5,3.5,2.3,17.5,11.5
+84,28,2026-06-15 08:12:00,Manana,Plin,BOLETA,B001-000023,EMITIDA,SKU-002,Aceite Vegetal Botella 900 ml,Abarrotes,Distribuidora Lima Norte S.A.C.,4,8.9,6.8,35.6,27.2
+79,27,2026-06-09 21:05:00,Tarde/Noche,Efectivo,BOLETA,B001-000022,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,4,4.8,3.2,19.2,12.8
+80,27,2026-06-09 21:05:00,Tarde/Noche,Efectivo,BOLETA,B001-000022,EMITIDA,SKU-018,Lavavajillas Liquido Limon 750 ml,Limpieza,Insumos del Hogar S.A.,2,7.2,5.1,14.4,10.2
+75,26,2026-06-04 08:18:00,Manana,Yape,BOLETA,B001-000021,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,4.6,3.5,23,17.5
+76,26,2026-06-04 08:18:00,Manana,Yape,BOLETA,B001-000021,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,1,5.2,3.7,5.2,3.7
+77,26,2026-06-04 08:18:00,Manana,Yape,BOLETA,B001-000021,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,1,6.8,5.1,6.8,5.1
+78,26,2026-06-04 08:18:00,Manana,Yape,BOLETA,B001-000021,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,5,8.5,6.2,42.5,31
+73,25,2026-05-27 12:42:00,Manana,Plin,FACTURA,F001-000005,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,7.8,5.7,23.4,17.1
+74,25,2026-05-27 12:42:00,Manana,Plin,FACTURA,F001-000005,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,4,6.8,5.1,27.2,20.4
+70,24,2026-05-21 18:42:00,Tarde/Noche,Efectivo,BOLETA,B001-000020,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,2,4.5,3.2,9,6.4
+71,24,2026-05-21 18:42:00,Tarde/Noche,Efectivo,BOLETA,B001-000020,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,4,4.6,3.5,18.4,14
+72,24,2026-05-21 18:42:00,Tarde/Noche,Efectivo,BOLETA,B001-000020,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.5,3.8,33,22.8
+68,23,2026-05-15 08:18:00,Manana,Yape,BOLETA,B001-000019,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,4,6.5,4.6,26,18.4
+69,23,2026-05-15 08:18:00,Manana,Yape,BOLETA,B001-000019,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,4,8.2,6.4,32.8,25.6
+66,22,2026-05-09 18:18:00,Tarde/Noche,Tarjeta,BOLETA,B001-000018,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,6,6.5,4.6,39,27.6
+67,22,2026-05-09 18:18:00,Tarde/Noche,Tarjeta,BOLETA,B001-000018,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,5.2,3.9,26,19.5
+62,21,2026-05-04 11:55:00,Manana,Plin,BOLETA,B001-000017,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,3,7.5,5.7,22.5,17.1
+63,21,2026-05-04 11:55:00,Manana,Plin,BOLETA,B001-000017,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,6,14.9,11.2,89.4,67.2
+64,21,2026-05-04 11:55:00,Manana,Plin,BOLETA,B001-000017,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,5,2,1.1,10,5.5
+65,21,2026-05-04 11:55:00,Manana,Plin,BOLETA,B001-000017,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,5,7.8,5.7,39,28.5
+58,20,2026-04-27 11:25:00,Manana,Yape,FACTURA,F001-000004,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,3,6.8,5.1,20.4,15.3
+59,20,2026-04-27 11:25:00,Manana,Yape,FACTURA,F001-000004,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,2,6.5,4.6,13,9.2
+60,20,2026-04-27 11:25:00,Manana,Yape,FACTURA,F001-000004,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.2,3.7,31.2,22.2
+61,20,2026-04-27 11:25:00,Manana,Yape,FACTURA,F001-000004,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,2,9.5,6.9,19,13.8
+55,19,2026-04-21 20:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000016,EMITIDA,SKU-001,Arroz Superior Bolsa 5 kg,Abarrotes,Distribuidora Lima Norte S.A.C.,3,21.5,17.2,64.5,51.6
+56,19,2026-04-21 20:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000016,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,3.4,2.4,17,12
+57,19,2026-04-21 20:55:00,Tarde/Noche,Tarjeta,BOLETA,B001-000016,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,6,7.5,5.6,45,33.6
+51,18,2026-04-15 09:42:00,Manana,Plin,BOLETA,B001-000015,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,6,2,1.1,12,6.6
+52,18,2026-04-15 09:42:00,Manana,Plin,BOLETA,B001-000015,EMITIDA,SKU-005,Leche Evaporada Tarro 400 g,Lacteos,Distribuidora Lima Norte S.A.C.,5,4.2,3.3,21,16.5
+53,18,2026-04-15 09:42:00,Manana,Plin,BOLETA,B001-000015,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,6,7.5,5.6,45,33.6
+54,18,2026-04-15 09:42:00,Manana,Plin,BOLETA,B001-000015,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,6,4.5,3.2,27,19.2
+48,17,2026-04-09 21:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000014,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,2,7.5,5.6,15,11.2
+49,17,2026-04-09 21:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000014,EMITIDA,SKU-015,Mantequilla con Sal Barra 200 g,Lacteos,Distribuidora Lima Norte S.A.C.,1,8.2,6.4,8.2,6.4
+50,17,2026-04-09 21:25:00,Tarde/Noche,Efectivo,BOLETA,B001-000014,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,3,3.4,2.4,10.2,7.2
+44,16,2026-04-04 08:05:00,Manana,Yape,BOLETA,B001-000013,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,6,14.9,11.2,89.4,67.2
+45,16,2026-04-04 08:05:00,Manana,Yape,BOLETA,B001-000013,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,1,8.5,6.2,8.5,6.2
+46,16,2026-04-04 08:05:00,Manana,Yape,BOLETA,B001-000013,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,2,6.8,5.1,13.6,10.2
+47,16,2026-04-04 08:05:00,Manana,Yape,BOLETA,B001-000013,EMITIDA,SKU-001,Arroz Superior Bolsa 5 kg,Abarrotes,Distribuidora Lima Norte S.A.C.,6,21.5,17.2,129,103.2
+41,15,2026-03-27 12:42:00,Manana,Plin,FACTURA,F001-000003,EMITIDA,SKU-004,Agua Mineral Sin Gas 625 ml,Bebidas,Comercializadora Andina E.I.R.L.,1,2,1.1,2,1.1
+42,15,2026-03-27 12:42:00,Manana,Plin,FACTURA,F001-000003,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,2,4.6,3.5,9.2,7
+43,15,2026-03-27 12:42:00,Manana,Plin,FACTURA,F001-000003,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,1,3.4,2.4,3.4,2.4
+37,14,2026-03-21 21:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000012,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,2,6.9,5,13.8,10
+38,14,2026-03-21 21:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000012,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,4,5.2,3.9,20.8,15.6
+39,14,2026-03-21 21:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000012,EMITIDA,SKU-013,Bebida Rehidratante Mora 500 ml,Bebidas,Comercializadora Andina E.I.R.L.,5,3.5,2.3,17.5,11.5
+40,14,2026-03-21 21:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000012,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.5,3.8,33,22.8
+33,13,2026-03-15 10:50:00,Manana,Yape,BOLETA,B001-000011,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,3,5.2,3.7,15.6,11.1
+34,13,2026-03-15 10:50:00,Manana,Yape,BOLETA,B001-000011,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,7.8,5.7,7.8,5.7
+35,13,2026-03-15 10:50:00,Manana,Yape,BOLETA,B001-000011,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,6,5.2,3.9,31.2,23.4
+36,13,2026-03-15 10:50:00,Manana,Yape,BOLETA,B001-000011,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,6.9,5,6.9,5
+31,12,2026-03-09 21:34:00,Tarde/Noche,Tarjeta,BOLETA,B001-000010,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,4.5,3.2,13.5,9.6
+32,12,2026-03-09 21:34:00,Tarde/Noche,Tarjeta,BOLETA,B001-000010,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,4,5.5,3.8,22,15.2
+29,11,2026-03-04 12:25:00,Manana,Plin,BOLETA,B001-000009,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,7.8,5.7,7.8,5.7
+30,11,2026-03-04 12:25:00,Manana,Plin,BOLETA,B001-000009,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,2,8.5,6.2,17,12.4
+27,10,2026-02-27 12:05:00,Manana,Yape,FACTURA,F001-000002,EMITIDA,SKU-017,Lejia Desinfectante Botella 1 L,Limpieza,Insumos del Hogar S.A.,6,4.8,3.2,28.8,19.2
+28,10,2026-02-27 12:05:00,Manana,Yape,FACTURA,F001-000002,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,4,7.9,6,31.6,24
+25,9,2026-02-21 18:34:00,Tarde/Noche,Tarjeta,BOLETA,B001-000008,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,1,14.9,11.2,14.9,11.2
+26,9,2026-02-21 18:34:00,Tarde/Noche,Tarjeta,BOLETA,B001-000008,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,6,6.9,5,41.4,30
+21,8,2026-02-15 12:18:00,Manana,Plin,BOLETA,B001-000007,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,3,6.5,4.6,19.5,13.8
+22,8,2026-02-15 12:18:00,Manana,Plin,BOLETA,B001-000007,EMITIDA,SKU-024,Shampoo Nutritivo Frasco 400 ml,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,14.9,11.2,44.7,33.6
+23,8,2026-02-15 12:18:00,Manana,Plin,BOLETA,B001-000007,EMITIDA,SKU-003,Gaseosa Sabor Naranja 1.5 L,Bebidas,Comercializadora Andina E.I.R.L.,4,5.5,3.8,22,15.2
+24,8,2026-02-15 12:18:00,Manana,Plin,BOLETA,B001-000007,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,6,6.8,5.1,40.8,30.6
+17,7,2026-02-09 19:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000006,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,4,8.5,6.2,34,24.8
+18,7,2026-02-09 19:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000006,EMITIDA,SKU-014,Yogurt Bebible Fresa 1 kg,Lacteos,Distribuidora Lima Norte S.A.C.,2,7.9,6,15.8,12
+19,7,2026-02-09 19:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000006,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,4,6.9,5,27.6,20
+20,7,2026-02-09 19:50:00,Tarde/Noche,Efectivo,BOLETA,B001-000006,EMITIDA,SKU-007,Azucar Rubia Domestica 1 kg,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,4.6,3.5,23,17.5
+15,6,2026-02-04 10:25:00,Manana,Yape,BOLETA,B001-000005,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,5,3.4,2.4,17,12
+16,6,2026-02-04 10:25:00,Manana,Yape,BOLETA,B001-000005,EMITIDA,SKU-019,Pan de Molde Blanco Bolsa 480 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,4,7.5,5.6,30,22.4
+12,5,2026-01-27 12:34:00,Manana,Plin,FACTURA,F001-000001,EMITIDA,SKU-008,Fideos Tallarin Grueso 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,3,3.4,2.4,10.2,7.2
+13,5,2026-01-27 12:34:00,Manana,Plin,FACTURA,F001-000001,EMITIDA,SKU-023,Jabon de Tocador Pack x3,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,7.8,5.7,23.4,17.1
+14,5,2026-01-27 12:34:00,Manana,Plin,FACTURA,F001-000001,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,1,7.5,5.7,7.5,5.7
+10,4,2026-01-21 20:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000004,EMITIDA,SKU-013,Bebida Rehidratante Mora 500 ml,Bebidas,Comercializadora Andina E.I.R.L.,6,3.5,2.3,21,13.8
+11,4,2026-01-21 20:55:00,Tarde/Noche,Efectivo,BOLETA,B001-000004,EMITIDA,SKU-011,Gaseosa Cola Negra 2.25 L,Bebidas,Comercializadora Andina E.I.R.L.,1,8.5,6.2,8.5,6.2
+6,3,2026-01-15 09:25:00,Manana,Yape,BOLETA,B001-000003,EMITIDA,SKU-020,Galletas Soda Pack x6,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,4,4.5,3.2,18,12.8
+7,3,2026-01-15 09:25:00,Manana,Yape,BOLETA,B001-000003,EMITIDA,SKU-006,Detergente en Polvo Bolsa 800 g,Limpieza,Insumos del Hogar S.A.,6,9.5,6.9,57,41.4
+8,3,2026-01-15 09:25:00,Manana,Yape,BOLETA,B001-000003,EMITIDA,SKU-010,Menestra Lenteja Calidad Extra 500 g,Abarrotes,Alicorp Distribucion Comas S.A.C.,3,5.2,3.9,15.6,11.7
+9,3,2026-01-15 09:25:00,Manana,Yape,BOLETA,B001-000003,EMITIDA,SKU-016,Queso Fresco Pasteurizado 250 g,Lacteos,Distribuidora Lima Norte S.A.C.,4,7.5,5.7,30,22.8
+3,2,2026-01-09 19:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000002,EMITIDA,SKU-002,Aceite Vegetal Botella 900 ml,Abarrotes,Distribuidora Lima Norte S.A.C.,3,8.9,6.8,26.7,20.4
+4,2,2026-01-09 19:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000002,EMITIDA,SKU-012,Jugo Nectar Durazno Caja 1 L,Bebidas,Comercializadora Andina E.I.R.L.,6,5.2,3.7,31.2,22.2
+5,2,2026-01-09 19:42:00,Tarde/Noche,Tarjeta,BOLETA,B001-000002,EMITIDA,SKU-009,Atun Filete en Aceite Lata 170 g,Abarrotes,Distribuidora Lima Norte S.A.C.,2,6.8,5.1,13.6,10.2
+1,1,2026-01-04 11:42:00,Manana,Plin,BOLETA,B001-000001,EMITIDA,SKU-021,Papas Fritas Clasicas Familiar 140 g,Panaderia y Snacks,Panificadora y Snacks del Norte S.R.L.,1,6.5,4.6,6.5,4.6
+2,1,2026-01-04 11:42:00,Manana,Plin,BOLETA,B001-000001,EMITIDA,SKU-022,Papel Higienico Doble Hoja x4,Cuidado Personal,Higiene & Bienestar Peru S.A.C.,3,6.9,5,20.7,15
