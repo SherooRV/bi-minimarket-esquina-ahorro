@@ -17,12 +17,10 @@ function nowLima() {
 
 function initDb(forceReset = false) {
   fs.mkdirSync(DATA_DIR, { recursive: true });
-  if (forceReset && fs.existsSync(DB_PATH)) {
-    if (db) db.close();
-    fs.unlinkSync(DB_PATH);
+  if (!db) {
+    db = new DatabaseSync(DB_PATH);
+    db.exec('PRAGMA foreign_keys = ON;');
   }
-  db = new DatabaseSync(DB_PATH);
-  db.exec('PRAGMA foreign_keys = ON;');
 
   db.exec(`
     CREATE TABLE IF NOT EXISTS categorias (
@@ -139,6 +137,24 @@ function initDb(forceReset = false) {
       observaciones TEXT
     );
   `);
+
+  if (forceReset) {
+    db.exec(`
+      PRAGMA foreign_keys = OFF;
+      DELETE FROM despachos;
+      DELETE FROM ordenes_reposicion;
+      DELETE FROM movimientos_inventario;
+      DELETE FROM comprobantes;
+      DELETE FROM detalle_ventas;
+      DELETE FROM ventas;
+      DELETE FROM clientes;
+      DELETE FROM productos;
+      DELETE FROM proveedores;
+      DELETE FROM categorias;
+      DELETE FROM sqlite_sequence;
+      PRAGMA foreign_keys = ON;
+    `);
+  }
 
   const countCat = db.prepare('SELECT COUNT(*) AS c FROM categorias').get().c;
   if (countCat === 0 && fs.existsSync(SEED_PATH)) {
