@@ -271,10 +271,10 @@ function renderChartMensual(rows, ocultarMargen) {
     const mh = (!ocultarMargen && r.margen) ? (r.margen / maxVal) * chartH : 0;
     const my = padT + chartH - mh;
     return `
-      <rect x="${x}" y="${y}" width="${barW}" height="${bh}" rx="5" fill="#0f766e" opacity="0.88">
+      <rect x="${x}" y="${y}" width="${barW}" height="${bh}" rx="5" fill="#15803d" opacity="0.9">
         <title>${r.mes}: Ventas S/ ${r.ventas.toFixed(2)}</title>
       </rect>
-      ${!ocultarMargen ? `<rect x="${x + barW * 0.22}" y="${my}" width="${barW * 0.56}" height="${mh}" rx="3" fill="#10b981"><title>Margen S/ ${Number(r.margen).toFixed(2)}</title></rect>` : ''}
+      ${!ocultarMargen ? `<rect x="${x + barW * 0.22}" y="${my}" width="${barW * 0.56}" height="${mh}" rx="3" fill="#f59e0b"><title>Margen S/ ${Number(r.margen).toFixed(2)}</title></rect>` : ''}
       <text x="${x + barW / 2}" y="${y - 5}" text-anchor="middle" font-size="10" fill="#334155" font-weight="600">${r.ventas.toFixed(0)}</text>
       <text x="${x + barW / 2}" y="${h - 12}" text-anchor="middle" font-size="10" fill="#64748b">${r.mes.slice(2)}</text>
     `;
@@ -288,8 +288,8 @@ function renderChartMensual(rows, ocultarMargen) {
       ${bars}
     </svg>
     <div style="display:flex;gap:14px;font-size:11px;color:#64748b;margin-top:4px;">
-      <span><b style="color:#0f766e;">■</b> Ventas Totales (S/)</span>
-      ${!ocultarMargen ? '<span><b style="color:#10b981;">■</b> Margen Bruto (S/)</span>' : ''}
+      <span><b style="color:#15803d;">■</b> Ventas Totales (S/)</span>
+      ${!ocultarMargen ? '<span><b style="color:#f59e0b;">■</b> Margen Bruto (S/)</span>' : ''}
     </div>
   `;
 }
@@ -305,7 +305,7 @@ function renderChartCategorias(rows) {
         <span>${PEN(r.ventas)} (${r.unidades} uds)</span>
       </div>
       <div style="height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden;">
-        <div style="height:100%;width:${(r.ventas / max) * 100}%;background:linear-gradient(90deg,#0f766e,#14b8a6);border-radius:99px;"></div>
+        <div style="height:100%;width:${(r.ventas / max) * 100}%;background:linear-gradient(90deg,#15803d,#22c55e);border-radius:99px;"></div>
       </div>
     </div>
   `).join('');
@@ -315,7 +315,7 @@ function renderChartMetodos(rows) {
   const el = document.getElementById('chartMetodos');
   if (!rows.length) { el.innerHTML = '<div class="empty-state">Sin datos</div>'; return; }
   const total = rows.reduce((a, b) => a + b.ventas, 0) || 1;
-  const colors = ['#0f766e', '#2563eb', '#7c3aed', '#d97706'];
+  const colors = ['#15803d', '#d97706', '#0f291e', '#10b981'];
   el.innerHTML = rows.map((r, i) => {
     const pct = ((r.ventas / total) * 100).toFixed(1);
     return `
