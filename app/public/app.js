@@ -117,7 +117,23 @@ async function init() {
   // Despachos filter
   document.getElementById('despFiltroMod').addEventListener('change', loadDespachos);
 
-  await loadDashboard();
+  // Deep-link via URL params (?view=inventario&rol=ALMACEN&boleta=60)
+  const qp = new URLSearchParams(window.location.search);
+  const qRol = qp.get('rol');
+  if (qRol && ['GERENCIA', 'CAJA', 'ALMACEN'].includes(qRol)) {
+    state.rol = qRol;
+    document.getElementById('rolSelect').value = qRol;
+  }
+  const qView = qp.get('view');
+  if (qView && VIEW_META[qView]) {
+    await switchView(qView);
+  } else {
+    await loadDashboard();
+  }
+  const qBoleta = qp.get('boleta');
+  if (qBoleta) {
+    await verComprobante(Number(qBoleta));
+  }
 }
 
 function populateCatalogSelects() {
